@@ -33480,9 +33480,9 @@ filmes = [
         "n": 0
     },
     {
-        "t": "",
-        "c": "https://placehold.jp/24/111111/ffffff/300x450.png?text=Sem%20Capa",
-        "a": "----",
+        "t": "2035 - CIDADE DO PESADELO",
+        "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/jZUxPwyK2Th9J8VIIjyDHQ0orU8.jpg",
+        "a": "2008",
         "link": "https://drive.google.com/file/d/0B6YDeOkBf2TUVHFwUG9CRUZ0bWs/preview",
         "link2": "https://u.pcloud.link/publink/show?code=XZAkWWJZivWcTSIgpehRdVLIYi2OlL9U3oKX",
         "tags": "DUB",
