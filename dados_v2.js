@@ -17788,12 +17788,13 @@ filmes = [
         "n": 1
     },
     {
-        "t": "NATAL NA MONTANHA BLUE RIDGE",
+        "t": "NATAL NA MONTANHA BLUE RIDGE - A BLUE RIDGE MOUNTAIN CHRISTMAS",
         "c": "https://image.tmdb.org/t/p/w300/sLWT1KPBJ1gm5TAb3yIgOfpG9jv.jpg",
         "a": "2019",
-        "link": "https://drive.google.com/file/d/1R8uu7U9Wi32JaBOv3vWrQ2od1hm93rXd/preview",
+        "link": "https://drive.google.com/file/d/19WJu4ml-fvBaSs5t-7ir5cAw05_Ajn9s/preview",
         "tags": "DUB",
-        "n": 1
+        "n": 1,
+        "link2": "https://u.pcloud.link/publink/show?code=XZ0xoWJZw8N6NQz5BtfV3fP8m3YIBu03NtA7"
     },
     {
         "t": "NO SEU NATAL OU NO MEU 2",
