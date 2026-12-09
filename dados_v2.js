@@ -27205,30 +27205,6 @@ filmes = [
         "n": 0
     },
     {
-        "t": "THE WEDDING VEIL EXPECTATIONS",
-        "c": "https://image.tmdb.org/t/p/w300/yLXwOSXGnFcTtIL5gKoWpTDfdfE.jpg",
-        "a": "2023",
-        "link": "https://drive.google.com/file/d/1LasOrHFTpHe1Z3k8Rc8sU0MrPP7_heH1/preview",
-        "tags": "LEG",
-        "n": 0
-    },
-    {
-        "t": "THE WEDDING VEIL",
-        "c": "https://image.tmdb.org/t/p/w300/6m2hIT83J8X2CZL6UymonowUyN5.jpg",
-        "a": "2022",
-        "link": "https://drive.google.com/file/d/1V_Df4t-jERv7OXUpH_HOI2FZSN4P_zPV/preview",
-        "tags": "LEG",
-        "n": 0
-    },
-    {
-        "t": "THE WEDDING VEIL UNVEILED",
-        "c": "https://image.tmdb.org/t/p/w300/bCezoMs5rbsvXYuapcdUYrjenmC.jpg",
-        "a": "2022",
-        "link": "https://drive.google.com/file/d/1tkPynv0AvxY1XxbXya5omCwMVCwgPCkH/preview",
-        "tags": "DUB",
-        "n": 0
-    },
-    {
         "t": "THE WINTER PALACE",
         "c": "https://image.tmdb.org/t/p/w300/14iIpUh848qIxhIJ1V1tu2iobKe.jpg",
         "a": "2022",
