@@ -27221,14 +27221,6 @@ filmes = [
         "n": 0
     },
     {
-        "t": "THE WEDDING VEIL LEGACY",
-        "c": "https://image.tmdb.org/t/p/w300/6nUMCanemRK5pRjhwPEgHRB1Nab.jpg",
-        "a": "2022",
-        "link": "https://drive.google.com/file/d/1r9WYk4muAww1pOqh4JONVvuhd2IcLcNA/preview",
-        "tags": "LEG",
-        "n": 0
-    },
-    {
         "t": "THE WEDDING VEIL UNVEILED",
         "c": "https://image.tmdb.org/t/p/w300/bCezoMs5rbsvXYuapcdUYrjenmC.jpg",
         "a": "2022",
