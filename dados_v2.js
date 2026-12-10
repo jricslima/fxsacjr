@@ -23083,14 +23083,6 @@ filmes = [
         "n": 0
     },
     {
-        "t": "PEGGY SUE SEU PASSADO A ESPERA",
-        "c": "https://image.tmdb.org/t/p/w300/loOEmSDdbZdHdn51hJr2Fona4HV.jpg",
-        "a": "1986",
-        "link": "https://drive.google.com/file/d/1N90aF4uX-LkZhtAy6GZQy986D9orhj6J/preview",
-        "tags": "DUB",
-        "n": 0
-    },
-    {
         "t": "PELÉ ETERNO",
         "c": "https://image.tmdb.org/t/p/w300/qxg4t41bE9PmjLUXkkLb7irD7Wu.jpg",
         "a": "2004",
