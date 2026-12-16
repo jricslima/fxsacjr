@@ -21981,9 +21981,9 @@ filmes = [
     },
     {
         "t": "ÓRFÃOS DA GUERRA",
-        "c": "https://image.tmdb.org/t/p/w300/8XjJT03UgjcbUpVuqZg5z5j450A.jpg",
+        "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/qjmo26BnSimVjhCE97cH8VCtEUV.jpg",
         "a": "2008",
-        "link": "https://drive.google.com/file/d/1/preview",
+        "link": "https://drive.google.com/file/d/1aJapH3fZMnYNmhDNLVKRO9GW3hi5i9SF/preview",
         "tags": "DUB",
         "n": 0
     },
