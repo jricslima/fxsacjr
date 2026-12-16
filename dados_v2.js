@@ -23144,7 +23144,7 @@ filmes = [
         "t": "PERCY JACKSON E O MAR DE MONSTROS",
         "c": "https://image.tmdb.org/t/p/w300/izLw6mf5coAJZV6n9wDfbYWXXHW.jpg",
         "a": "2013",
-        "link": "https://drive.google.com/file/d/0B5D1SaJxbV4ISzdmS0dXYnNueWs/preview",
+        "link": "https://drive.google.com/file/d/19pnHgwUMTe11Lqa_rqye5wg8grDO3SIK/preview",
         "tags": "DUB",
         "n": 0
     },
@@ -23584,7 +23584,7 @@ filmes = [
         "t": "PRENDA ME SE FOR CAPAZ",
         "c": "https://image.tmdb.org/t/p/w300/pSaqcj3pwTKt34cyn6NrBE7V4eH.jpg",
         "a": "2002",
-        "link": "https://drive.google.com/file/d/1tUlhG994IdeuhcI1ErMiUFeWURxrIg03/preview",
+        "link": "https://drive.google.com/file/d/10bmXv4NiupwbNzgyt8xam94Frk0e-oGm/preview",
         "tags": "DUB",
         "n": 0
     },
@@ -25664,7 +25664,7 @@ filmes = [
         "t": "SEXY POR ACIDENTE",
         "c": "https://image.tmdb.org/t/p/w300/zAVxVGlxWFOV9ae4hPh9eau2PDk.jpg",
         "a": "2018",
-        "link": "https://drive.google.com/file/d/13sf3loKcFPYwFckVdacqZ8OIoMKlpO0r/preview",
+        "link": "https://drive.google.com/file/d/1cc_7ogs2s1SjbqyI2YwBo70UkTMI2bNs/preview",
         "tags": "DUB",
         "n": 0
     },
@@ -25696,7 +25696,7 @@ filmes = [
         "t": "SHERLOCK HOLMES",
         "c": "https://image.tmdb.org/t/p/w300/19ZNLpF6ibwcFIynGb65X3Z1bnL.jpg",
         "a": "2009",
-        "link": "https://drive.google.com/file/d/0B3kVhZQ7U7RFcWdaV0hoQVZ6Wjg/preview",
+        "link": "https://drive.google.com/file/d/13YIdVz2CPx5_e5wEKLctdJML8CiixXLS/preview",
         "tags": "DUB",
         "n": 0
     },
@@ -27242,7 +27242,7 @@ filmes = [
         "t": "THELMA & LOUISE",
         "c": "https://image.tmdb.org/t/p/w300/gQSUVGR80RVHxJywtwXm2qa1ebi.jpg",
         "a": "1991",
-        "link": "https://drive.google.com/file/d/1HRF3WH4JiV6qV6WxPQTLaQJ73q6VCR1O/preview",
+        "link": "https://drive.google.com/file/d/1YcBQH5IRJ-DMdGDwYDqBh4ysiOIRGCLH/preview",
         "tags": "DUB",
         "n": 0
     },
@@ -27267,7 +27267,7 @@ filmes = [
         "t": "THOR O MUNDO SOMBRIO",
         "c": "https://image.tmdb.org/t/p/w300/9qdqXIx2neypuT1kWKCTI2vsO4q.jpg",
         "a": "2013",
-        "link": "https://drive.google.com/file/d/1BQPEab7Bju3_1ZhZ2PdYCMuR0d-KVuPA/preview",
+        "link": "https://drive.google.com/file/d/17_newdGY6G3y0VpUkYdz3cazoAgO2KJz/preview",
         "tags": "DUB",
         "n": 0
     },
@@ -27339,7 +27339,7 @@ filmes = [
         "t": "TINKER BELL E O MONSTRO DA TERRA DO NUNCA",
         "c": "https://image.tmdb.org/t/p/w300/rWC9LUDVrGNRZvzFEqrSt9mJcBA.jpg",
         "a": "2014",
-        "link": "https://drive.google.com/file/d/0Bw2Pp3dPqB3IY3RBc0dwTUE0MzQ/preview",
+        "link": "https://drive.google.com/file/d/1KHy6bKxiawXcQua3YoMpG81dVSGOcs1i/preview",
         "tags": "DUB",
         "n": 0
     },
@@ -27660,7 +27660,7 @@ filmes = [
         "t": "TUDO E TODAS AS COISAS",
         "c": "https://image.tmdb.org/t/p/w300/24NQ87f9LI5Md9vSkSCtpRPiFAq.jpg",
         "a": "2017",
-        "link": "https://drive.google.com/file/d/12hRZYx3Hif7mLDA3fk8s-DV3Ix26sD3F/preview",
+        "link": "https://drive.google.com/file/d/1h_J6K8lXqQtN0HEDrlSaqPWf1qnNGKFs/preview",
         "tags": "DUB",
         "n": 0
     },
@@ -28677,7 +28677,7 @@ filmes = [
         "t": "UM AMOR COM SABOR DE NATAL",
         "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/kIV1ZYWl0EFbB0TXI2MNre6uLUV.jpg",
         "a": "2022",
-        "link": "https://drive.google.com/file/d/1uJ4JZRYebype6NnxlLE5Oo0Ft_RGRb3D/preview",
+        "link": "https://drive.google.com/file/d/17kdVEZzHtQQjgx6hhZ7wv3vQuKDWHvnM/preview",
         "tags": "DUB",
         "n": 1
     },
@@ -28717,7 +28717,7 @@ filmes = [
         "t": "UM AMOR PARA RECORDAR",
         "c": "https://image.tmdb.org/t/p/w300/2TyQCwl1qVW8gusXWryxD9pxV3b.jpg",
         "a": "2002",
-        "link": "https://drive.google.com/file/d/1ntLh-ZEdgV1abT8sWaFwrU9dqYx1ej5J/preview",
+        "link": "https://drive.google.com/file/d/1JGdx35OjTIMaKY1dmk4QsRM5qp8FxNIy/preview",
         "tags": "DUB",
         "n": 0
     },
