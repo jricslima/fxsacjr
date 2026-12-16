@@ -10914,9 +10914,10 @@ filmes = [
         "t": "DUNA",
         "c": "https://www.themoviedb.org/t/p/w300/eLXRCSKXAo9831a9Bw22TdZSnzL.jpg",
         "a": "2021",
-        "link": "https://drive.google.com/file/d/1qYncyOnIsYYqCcMirFKdMBhT3WnMXkDj/preview",
+        "link": "https://drive.google.com/file/d/1VovcsuXGu3K_SDRVqa_0BusdISH2PFI_/preview",
         "tags": "DUB",
-        "n": 0
+        "n": 0,
+        "link2": "https://u.pcloud.link/publink/show?code=XZ6GHWJZF0B7n3mc5BReCGyq2fICfRb1oIAV"
     },
     {
         "t": "DUNE WORLD",
@@ -11002,17 +11003,19 @@ filmes = [
         "t": "ENOLA HOLMES",
         "c": "https://image.tmdb.org/t/p/w300/riYInlsq2kf1AWoGm80JQW5dLKp.jpg",
         "a": "2020",
-        "link": "https://drive.google.com/file/d/1UV-9iT3ToXcMJPRaA0YEkq5vQHWEmSIV/preview",
-        "tags": "DUB",
-        "n": 0
+        "link": "https://drive.google.com/file/d/1GWKGX71eQ4FRUaDeOJiH49yakmo6jkVb/preview",
+        "tags": "DUAL",
+        "n": 0,
+        "link2": "https://u.pcloud.link/publink/show?code=XZL12WJZdY16vRt94zYoQKmofuxpaf2YzC4V"
     },
     {
         "t": "ENOLA HOLMES 2",
         "c": "https://image.tmdb.org/t/p/w300/tegBpjM5ODoYoM1NjaiHVLEA0QM.jpg",
         "a": "2022",
-        "link": "https://drive.google.com/file/d/1AmGR81jooaJqDqCEyFPV8Q5mCHQyzgA-/preview",
-        "tags": "DUB",
-        "n": 0
+        "link": "https://drive.google.com/file/d/1JK_jH5NFZ7jh3Fg_KmnxT8ux0KzS0_OE/preview",
+        "tags": "DUAL",
+        "n": 0,
+        "link2": "https://u.pcloud.link/publink/show?code=XZS92WJZ0Sd5JVr3TgJnIROIpM6xQ4Ki7wEX"
     },
     {
         "t": "ENCONTROS CASUAIS",
@@ -11770,10 +11773,11 @@ filmes = [
     {
         "t": "EM QUEDA LIVRE",
         "c": "https://image.tmdb.org/t/p/w300/hCfe6xbM3dcV5AYTL5KQn8AUKRD.jpg",
-        "a": "2015",
-        "link": "https://drive.google.com/file/d/0B1b41N9wDOlQWjl1andSZzhiWEE/preview",
+        "a": "https://drive.google.com/file/d/1mPyPLmIF55t_lCtN0QQE9-7QaKUKEjki/view?usp=sharing",
+        "link": "https://drive.google.com/file/d/1mPyPLmIF55t_lCtN0QQE9-7QaKUKEjki/preview",
         "tags": "DUB",
-        "n": 0
+        "n": 0,
+        "link2": "https://u.pcloud.link/publink/show?code=XZ92uWJZznAD6vklOj783KHU9P3w2J5Kdl8y"
     },
     {
         "t": "EM SEUS PASSOS, O QUE FARIA JESUS?",
@@ -12195,17 +12199,19 @@ filmes = [
         "t": "EXCLUÍDOS",
         "c": "https://image.tmdb.org/t/p/w300/w3nvKg5Ntog0VeWsBqCysxfNNFL.jpg",
         "a": "2023",
-        "link": "https://drive.google.com/file/d/10MYUJaIMYfK1QeK-Mx6tirot4W2OxRlx/preview",
+        "link": "https://drive.google.com/file/d/1QdnEpZgmaEduNKJ2VEzN3X6ajiVBr9Wf/preview",
         "tags": "DUB",
-        "n": 0
+        "n": 0,
+        "link2": "https://u.pcloud.link/publink/show?code=XZYG2WJZKMhOzIGPMQbNerj2s2JUaHYGnerX"
     },
     {
         "t": "ÊXODO DEUSES E REIS",
         "c": "https://image.tmdb.org/t/p/w300/mhycVihAv8htYR1rApGYB9HyRYr.jpg",
         "a": "2014",
-        "link": "https://drive.google.com/file/d/0Bx10rH9uV71QcVpoam1fVl8ySGs/preview",
+        "link": "https://drive.google.com/file/d/1v4uak24Bu2I7sf5ZKq1Z-3r2CsIYqMEu/preview",
         "tags": "DUB",
-        "n": 0
+        "n": 0,
+        "link2": "https://u.pcloud.link/publink/show?code=XZ2VWWJZcU5vcOyfcDz8AsHUR4kp8mSz99C7"
     },
     {
         "t": "EXPLOTA EXPLOTA",
@@ -12708,9 +12714,10 @@ filmes = [
         "t": "FOOTLOOSE RITMO LOUCO",
         "c": "https://image.tmdb.org/t/p/w300/p2MXCSI3nbzA1CqaDOSE2y8fvAE.jpg",
         "a": "1984",
-        "link": "https://drive.google.com/file/d/1wb2UnP_MUp6LKPpaaRb-GzZAsfXeOYT_/preview",
+        "link": "https://drive.google.com/file/d/19u1swp54VN8jFj4Nf0Xw8Mxe_TiC3SPa/preview",
         "tags": "DUB",
-        "n": 0
+        "n": 0,
+        "link2": "https://u.pcloud.link/publink/show?code=XZUjDWJZl6YO69u2Q3RVbLQXzj39bHUX1Mmy"
     },
     {
         "t": "FOR LOVE AND HONOR",
@@ -13613,9 +13620,10 @@ filmes = [
         "t": "HECTOR E A PROCURA DA FELICIDADE",
         "c": "https://image.tmdb.org/t/p/w300/7txoUYvjP9UK5pVetfoOHDRjnyQ.jpg",
         "a": "2014",
-        "link": "https://drive.google.com/file/d/0B47FmHR3YAplQ1pBNUx1cTR3dkE/preview",
+        "link": "https://drive.google.com/file/d/1uvgjN573DSecPk_ZX2I3LVGnwpLRSd7m/preview",
         "tags": "DUB",
-        "n": 0
+        "n": 0,
+        "link2": "https://u.pcloud.link/publink/show?code=XZd9DWJZurklknmvWKLe3frWooP775q3F3YX"
     },
     {
         "t": "HER PEN PAL",
@@ -13725,9 +13733,10 @@ filmes = [
         "t": "HOMEM DE FERRO 3",
         "c": "https://image.tmdb.org/t/p/w300/C7MZwRTjvEy7gkWcLJeBGZFE1w.jpg",
         "a": "2013",
-        "link": "https://drive.google.com/file/d/10hzyDPVb1jA7nIb5suk3DOh3Bqbq5tNc/preview",
+        "link": "https://drive.google.com/file/d/1gUE4cvFSlgGTslT-CayObMDBtUGQ7alA/preview",
         "tags": "DUB",
-        "n": 0
+        "n": 0,
+        "link2": "https://u.pcloud.link/publink/show?code=XZ9MDWJZbzvTKY5EJaLaD646N1yX7S5TkGqy"
     },
     {
         "t": "HOMEM DE PALHA",
@@ -13741,9 +13750,10 @@ filmes = [
         "t": "HOMEM FORMIGA",
         "c": "https://image.tmdb.org/t/p/w300/lsiy4IcnbtChkayPMxLda2fq4xM.jpg",
         "a": "2015",
-        "link": "https://drive.google.com/file/d/0B77mza-lJWUyVFhLVy1BVVIzaXM/preview",
+        "link": "https://drive.google.com/file/d/1ikfdtxGZqJlS4nrfkHF7CUlzw1wsd-a1/preview",
         "tags": "DUB",
-        "n": 0
+        "n": 0,
+        "link2": "https://u.pcloud.link/publink/show?code=XZmgDWJZ4XQlKutQu7bKEXljkI4GG0Hnyu7X"
     },
     {
         "t": "HOMEM ARANHA SEM VOLTA PARA CASA",
@@ -13765,9 +13775,10 @@ filmes = [
         "t": "HOMENS MULHERES E FILHOS",
         "c": "https://image.tmdb.org/t/p/w300/28xrWaYrQ19BPNvUcuySyyXm6kz.jpg",
         "a": "2014",
-        "link": "https://drive.google.com/file/d/0B7_EsOEFM1FccEtDbXppM3FqbTg/preview",
+        "link": "https://drive.google.com/file/d/1A2t-nYVwHY_UFfz8ppt2jHd5S0Ftc-CG/preview",
         "tags": "DUB",
-        "n": 0
+        "n": 0,
+        "link2": "https://u.pcloud.link/publink/show?code=XZQetDJZnMCHekrIkhJPTeUuqhVgbzq0eoQM4pczjH24wjOH1onB"
     },
     {
         "t": "HOTEL TRANSILVÂNIA 4",
@@ -14037,9 +14048,10 @@ filmes = [
         "t": "INFILTRADO",
         "c": "https://image.tmdb.org/t/p/w300/qtnAwzDapzOML4Q9p7lv2bk5gvz.jpg",
         "a": "2006",
-        "link": "https://drive.google.com/file/d/1ucsnGHxdzJcRxHiwatqJP7VfeZ7xZTqs/preview",
+        "link": "https://drive.google.com/file/d/1Zz2kBC7Zb_AMQIVmbiNdamJfH_EAfNTv/preview",
         "tags": "DUB",
-        "n": 0
+        "n": 0,
+        "link2": "https://u.pcloud.link/publink/show?code=XZtcqDJZ7lmNbdyNpgRbVdKyJjbQ37Swg3XIorWRk6hADQdaAiA5"
     },
     {
         "t": "INIMIGO DO ESTADO",
@@ -14053,9 +14065,10 @@ filmes = [
         "t": "INIMIGO EM CASA",
         "c": "https://image.tmdb.org/t/p/w300/15rcTpG70fd1yKFcDB6IyEWYiEw.jpg",
         "a": "2001",
-        "link": "https://drive.google.com/file/d/1UCBOjVvW0ZySiT3i3r_wLVW5IN9BFKnz/preview",
-        "tags": "DUB",
-        "n": 0
+        "link": "https://drive.google.com/file/d/15wkCS8UHW9rwk1x6fhgJypXrWtGnPHXv/preview",
+        "tags": "DUAL",
+        "n": 0,
+        "link2": "https://u.pcloud.link/publink/show?code=XZBMtDJZquo5byhFr3Vn3Jsta15Lo0jnhCpYvh5emE8VBX8kc5tj"
     },
     {
         "t": "INIMIGO MEU",
@@ -14189,9 +14202,10 @@ filmes = [
         "t": "IRRESISTÍVEL PAIXÃO",
         "c": "https://image.tmdb.org/t/p/w300/xjCFrWKlejx7paeYFnwDTLtiuI3.jpg",
         "a": "1998",
-        "link": "https://drive.google.com/file/d/0B1b41N9wDOlQSS1WQnQ5bWdwcGM/preview",
+        "link": "https://drive.google.com/file/d/1AmaHTjHfEHAjL_YKvyBzBQY0qRxj2Bhk/preview",
         "tags": "DUB",
-        "n": 0
+        "n": 0,
+        "link2": "https://u.pcloud.link/publink/show?code=XZHgtDJZ2i8dN4liljYEWdD4HvVMuXC9pX2oBQRVSE9TafzxEVqB"
     },
     {
         "t": "ISOLADOS DO MUNDO",
@@ -14469,9 +14483,10 @@ filmes = [
         "t": "JOGADA CERTA",
         "c": "https://image.tmdb.org/t/p/w300/dJuWCqpyJOERLdjMq7UHrAbYQsq.jpg",
         "a": "2010",
-        "link": "https://drive.google.com/file/d/1DwYTejOs8rUxpdmWJX0den4EGv7mX7Bf/preview",
+        "link": "https://drive.google.com/file/d/1kIgtPqKzbXYGZZhhJyJsYHl1d-DlV5aT/preview",
         "tags": "DUB",
-        "n": 0
+        "n": 0,
+        "link2": "https://u.pcloud.link/publink/show?code=XZCCtDJZQoi0EnA2QYbIMoff6YlQWBBA5IvGuKHKLqeTvwbWIaJV"
     },
     {
         "t": "JOGADA DE MESTRE",
@@ -15205,9 +15220,10 @@ filmes = [
         "t": "LA LA LAND CANTANDO ESTAÇÕES",
         "c": "https://image.tmdb.org/t/p/w300/AvMietG6xuobpSSdmVnKuTjv4bL.jpg",
         "a": "2016",
-        "link": "https://drive.google.com/file/d/1Muumu2HJ6Z5DJ7wuVwY286oRftnxRnTD/preview",
+        "link": "https://drive.google.com/file/d/1ezu2qDLH22ZUEcb5CO53XsyIjklSTcu_/preview",
         "tags": "DUB",
-        "n": 0
+        "n": 0,
+        "link2": "https://u.pcloud.link/publink/show?code=XZndtDJZws7z0gQNsphdg5Ki0dT8rmjji9cidycQpMPfhaqt7eyR"
     },
     {
         "t": "LAÇOS DE NATAL",
@@ -15293,17 +15309,19 @@ filmes = [
         "t": "LEGALMENTE LOIRA 2",
         "c": "https://image.tmdb.org/t/p/w300/zPTwoOdHMupVncmn3LveSGag4Mt.jpg",
         "a": "2003",
-        "link": "https://drive.google.com/file/d/1-2HfB-JTtDTRtRJs2IJTmxKPDv8X2Vhj/preview",
+        "link": "https://drive.google.com/file/d/1WpNQJQF6V3iQxOWrFTCkjYewXt6S2kwl/preview",
         "tags": "DUB",
-        "n": 0
+        "n": 0,
+        "link2": "https://u.pcloud.link/publink/show?code=XZ06tDJZ2j3IFlKsHQz2n7l5JpoTTmUsMOlHOGaFHqMgpGz3l9sL"
     },
     {
         "t": "LEGALMENTE LOIRA",
         "c": "https://image.tmdb.org/t/p/w300/zlieYqoBgbcIhYT8CgSGu4QRXWw.jpg",
         "a": "2001",
-        "link": "https://drive.google.com/file/d/1FsDxlVrEFkuoE2rTKWGx6ANT0XVp1BAn/preview",
+        "link": "https://drive.google.com/file/d/1gqUA9xPmRNXBmN_Yt6XjUpA0bHeyczzx/preview",
         "tags": "DUB",
-        "n": 0
+        "n": 0,
+        "link2": "https://u.pcloud.link/publink/show?code=XZpttDJZeHg5E3f7KDVPVhh1S9jQnhyPhRG8YXxbRD9tNvjJlNGk"
     },
     {
         "t": "LEGALMENTE LOIRAS",
@@ -15709,7 +15727,7 @@ filmes = [
         "t": "LUCY",
         "c": "https://image.tmdb.org/t/p/w300/6f10Yn1vooCMhb6DrY6AvsK19Yh.jpg",
         "a": "2014",
-        "link": "https://drive.google.com/file/d/1A7r1fNd3Rm2T8l_G9Ysoysil6UyKb0ul/preview",
+        "link": "https://drive.google.com/file/d/13_4P7UwqQ7_7G2gCRZEFGWMD7L_vt2xY/preview",
         "tags": "DUB",
         "n": 0
     },
@@ -16365,9 +16383,10 @@ filmes = [
         "t": "MAD MAX ESTRADA DA FÚRIA",
         "c": "https://image.tmdb.org/t/p/w300/tH64gzAHDFg7EFcgfkkZyHdGM5P.jpg",
         "a": "2015",
-        "link": "https://drive.google.com/file/d/1kVIe5EY2Tg5Tdb5YZeYeP_KQyJce-sby/preview",
+        "link": "https://drive.google.com/file/d/1gSOe3DA_0Xv7FNH6S6uIs9GjqodBM5CK/preview",
         "tags": "DUB",
-        "n": 0
+        "n": 0,
+        "link2": "https://u.pcloud.link/publink/show?code=XZ6bEDJZ8hze53P1bvREr9uHfuw2jLxRRtvNWqgU5Sw5MuLiFgl0"
     },
     {
         "t": "MAD MAX 3",
@@ -16445,9 +16464,10 @@ filmes = [
         "t": "MAMMA MIA",
         "c": "https://image.tmdb.org/t/p/w300/xb3SnxHBLYUjpYU78C0qv0RLLtd.jpg",
         "a": "2008",
-        "link": "https://drive.google.com/file/d/1K3PRxohvZ7TkqcOfEcdEfnDYPLIIJL_W/preview",
+        "link": "https://drive.google.com/file/d/0BxH99VHallX2ZkJodGFGdUk1X3M/preview",
         "tags": "DUB",
-        "n": 0
+        "n": 0,
+        "link2": "https://u.pcloud.link/publink/show?code=XZVbEDJZhbEHRL6DEX486THIksCFD03CD2j3xMYjBlLH9KgJXTwH"
     },
     {
         "t": "MÃOS TALENTOSAS A HISTORIA DE BEN CARSON",
@@ -17021,9 +17041,10 @@ filmes = [
         "t": "MEU PRIMEIRO AMOR",
         "c": "https://image.tmdb.org/t/p/w300/jxBpeHXzPpopo2SS9fit2cdnZJb.jpg",
         "a": "1991",
-        "link": "https://drive.google.com/file/d/1CuWqQdj1UK-Xya9ZnD2Vs-yOsa--5Cb3/preview",
+        "link": "https://drive.google.com/file/d/14z8-vUOltDqZfVD2xqAppmPJT2nortu_/preview",
         "tags": "DUB",
-        "n": 0
+        "n": 0,
+        "link2": "https://u.pcloud.link/publink/show?code=XZbuEDJZIpSUVma7ABfM4sr8yAKQNf1yPLasSMnBzjKV8GaN3sSB"
     },
     {
         "t": "MEU ROMANCE PERFEITO",
@@ -17349,9 +17370,10 @@ filmes = [
         "t": "MR. GO",
         "c": "https://image.tmdb.org/t/p/w300/nAivSeq1nNwSBIbM8zZGz6GXa9t.jpg",
         "a": "1977",
-        "link": "https://drive.google.com/file/d/1B7MXnxnhfd6K8MhYBCuB2K0p5zih4B7G/preview",
+        "link": "https://drive.google.com/file/d/1hoYw1t4oB3UauSu_VP6Y9vLyJjTukmNL/preview",
         "tags": "LEG",
-        "n": 0
+        "n": 0,
+        "link2": "https://u.pcloud.link/publink/show?code=XZACEDJZFeGJAdXxsDREc5254ha9vbRCYTC53AgwQgTLNRYAW3lu"
     },
     {
         "t": "MUDANÇA DE HÁBITO 2",
@@ -17916,9 +17938,10 @@ filmes = [
         "t": "NA SINFONIA DO CORAÇÃO",
         "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/cmnU2u5WJjl8R6Q0JX2eBN7RpGY.jpg",
         "a": "2022",
-        "link": "https://drive.google.com/file/d/1BbySfalDWi1UAiAggTqi5fupTqzr49JG/preview",
+        "link": "https://drive.google.com/file/d/1uZ1mzAfMOdrLsVKdWHOa-XytvrFgLknw/preview",
         "tags": "DUB",
-        "n": 0
+        "n": 0,
+        "link2": "https://u.pcloud.link/publink/show?code=XZLwEDJZg9AdcXVFoM7vip3KdRrTeQhhUh740JSmY8gSX5dlRAVJ"
     },
     {
         "t": "NA SUA CASA OU NA MINHA?",
@@ -18028,9 +18051,10 @@ filmes = [
         "t": "NÃO SE PREOCUPE, QUERIDA",
         "c": "https://image.tmdb.org/t/p/w300/wkEuGtrwmQwk7U3FYzIYhmAwDhG.jpg",
         "a": "2022",
-        "link": "https://drive.google.com/file/d/1VcUp-a8fgG0kU7V4iOEbERGwyGsINjt5/preview",
+        "link": "https://drive.google.com/file/d/1oUPNHt9BYdKvcJa5Efu32FeJ4RPiao-G/preview",
         "tags": "DUB",
-        "n": 0
+        "n": 0,
+        "link2": "https://u.pcloud.link/publink/show?code=XZAKEDJZoJOOf1pHaTb2TtA4ifel6zYY8NG32dBsFvSj2uaTnSBR"
     },
     {
         "t": "NÃO SEI COMO ELA CONSEGUE",
@@ -18151,10 +18175,10 @@ filmes = [
         "t": "NATAL EM BOA FORMA - FIT FOR CHRISTMAS",
         "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/tuoVeTYfR2DZMpntRwsjuJHivFG.jpg",
         "a": "2022",
-        "link": "https://drive.google.com/file/d/1oW7EznWN_3pZUGtpn7xjdlMNpdJ8Rfj-/preview",
+        "link": "https://drive.google.com/file/d/1i88fs4c-rxceZq085rNjrRtLBW9_Pnea/preview",
         "tags": "DUB",
         "n": 1,
-        "link2": "https://u.pcloud.link/publink/show?code=XZb0nWJZpkHAIBPnHs5okYKlw3S7ffXGu7tV"
+        "link2": "https://u.pcloud.link/publink/show?code=XZLBEDJZPQztF2iEM4yeG2HSiXyh97LqdV97BhX1pHWPjS5CHHWz"
     },
     {
         "t": "NATAL EM CANAÃ - NATAL EM CANAAN - CHRISTMAS COMES HOME TO CANAAN",
@@ -19862,9 +19886,10 @@ filmes = [
         "t": "O AMOR ESTÁ NO AR",
         "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/wFZ0gxa9fxaA7gk6v5nH1hyYfDi.jpg",
         "a": "2023",
-        "link": "https://drive.google.com/file/d/1F1Lro2iCShX92vVz4hxX-oWajiGX5Xim/preview",
+        "link": "https://drive.google.com/file/d/1xxP0SwTk2aUHdS2vNC2VVC9sRlqL9OkJ/preview",
         "tags": "DUB",
-        "n": 0
+        "n": 0,
+        "link2": "https://u.pcloud.link/publink/show?code=XZ8OEDJZpVFSt8ub90S8LBf9fFMoX76RDf4ER29j5h8hYpanPA30"
     },
     {
         "t": "O AMOR MANDOU MENSAGEM",
@@ -20702,9 +20727,10 @@ filmes = [
         "t": "O HOMEM DE AÇO",
         "c": "https://image.tmdb.org/t/p/w300/cheo9jDPfyW1GevfPjXtnO91KNe.jpg",
         "a": "2013",
-        "link": "https://drive.google.com/file/d/19rbJqyUD2loO1UKkIPcJlQ8nChXGwYsJ/preview",
+        "link": "https://drive.google.com/file/d/1205nSGX1uVmTNsM5-a2ckUya4MDUjp2W/preview",
         "tags": "DUB",
-        "n": 0
+        "n": 0,
+        "link2": "https://u.pcloud.link/publink/show?code=XZrOEDJZcgxmSKDjAHFAvvi5zrn0bFICGI0UtiynyyaWbJe9bveQ"
     },
     {
         "t": "O HOMEM MAIS PROCURADO DO MUNDO",
@@ -20830,9 +20856,10 @@ filmes = [
         "t": "O LIVRO DE ELI",
         "c": "https://image.tmdb.org/t/p/w300/hUS4hknUZGJKqdFWf04eNSaaRfC.jpg",
         "a": "2010",
-        "link": "https://drive.google.com/file/d/1ydUR0s5QycuaMf0zbdHDb0jgAaMktMrj/preview",
+        "link": "https://drive.google.com/file/d/1FhK9IuIRTUC9ViQYUF8sSA5o13D0HWYT/preview",
         "tags": "DUB",
-        "n": 0
+        "n": 0,
+        "link2": "https://u.pcloud.link/publink/show?code=XZKOEDJZdfAHRJqCVz58fpubWbwB2kUmPd18JaKvXsqGRRsLqvoL"
     },
     {
         "t": "O LIVRO DE RUTE UMA JORNADA DE AMOR",
@@ -21382,9 +21409,10 @@ filmes = [
         "t": "O REINO GELADO 2",
         "c": "https://image.tmdb.org/t/p/w300/mZJGBPMZy2Fy1yFVHmLNK3BznP4.jpg",
         "a": "2014",
-        "link": "https://drive.google.com/file/d/1uinqaCNLYWpnUwyVJ8C9BZsY71FeqFwI/preview",
+        "link": "https://drive.google.com/file/d/16Ntj7Z8oMaN3VnkQh8N-Q1IzSimXhiFj/preview",
         "tags": "DUB",
-        "n": 0
+        "n": 0,
+        "link2": "https://u.pcloud.link/publink/show?code=XZHIEDJZdKzQfegUiX84BSf5gOtcN4XWIFt2vVnJHs2rgmg9WxMQ"
     },
     {
         "t": "O REINO PROIBIDO",
@@ -21574,9 +21602,10 @@ filmes = [
         "t": "O SILÊNCIO DOS INOCENTES",
         "c": "https://image.tmdb.org/t/p/w300/9IflTrxN8yw44ZxhfvJPziGzGHM.jpg",
         "a": "1991",
-        "link": "https://drive.google.com/file/d/0B77mza-lJWUyZnFpYV9qZXV0S1U/preview",
+        "link": "https://drive.google.com/file/d/1U-i8RgN1-tlCzNMMYM17w69_Z5aFS69z/preview",
         "tags": "DUB",
-        "n": 0
+        "n": 0,
+        "link2": "https://u.pcloud.link/publink/show?code=XZRvEDJZ9gaDIn8FCfJzhtbBAp5WDpsI41dzKB3g07A83VXLkdam"
     },
     {
         "t": "O SÓCIO",
@@ -21750,9 +21779,10 @@ filmes = [
         "t": "OBLIVION",
         "c": "https://image.tmdb.org/t/p/w300/2dFtz5AgErxlTg5hnDhLSOJQf28.jpg",
         "a": "2013",
-        "link": "https://drive.google.com/file/d/1KjthRSm2Qvf7I6is2HozMn5ioMVKY6hD/preview",
+        "link": "https://drive.google.com/file/d/17yDVUAvnlEUPgfS6HqLWNnaJEZ6ehri_/preview",
         "tags": "DUB",
-        "n": 0
+        "n": 0,
+        "link2": "https://u.pcloud.link/publink/show?code=XZDiEDJZK0A1GiNM4QVSo4yiJ7CcQFmCVFLwg8m2VQCSs1Qegmj7"
     },
     {
         "t": "OBSERVADOR",
@@ -21774,9 +21804,10 @@ filmes = [
         "t": "ODISSEIA PARA ALEM DO SOL",
         "c": "https://image.tmdb.org/t/p/w300/tW7Dr74ovic9wTAqoeRZy2SQ96L.jpg",
         "a": "1969",
-        "link": "https://drive.google.com/file/d/1DvncaSUlRYnMfr-bURFG2ELhIik6seb8/preview",
+        "link": "https://drive.google.com/file/d/1DddG4vB7aHfT2vupsM5ULO5vPybj5pCB/preview",
         "tags": "DUB",
-        "n": 0
+        "n": 0,
+        "link2": "https://u.pcloud.link/publink/show?code=XZBcEDJZOMj7agXiaMHMxYe7EYY5lSSr2kwlkFMIY3T9kQ29A3kR"
     },
     {
         "t": "OFF THE MENU",
@@ -21804,11 +21835,12 @@ filmes = [
     },
     {
         "t": "OLHO POR OLHO",
-        "c": "https://image.tmdb.org/t/p/w300/8eHPtHkaXfQkew5ClTL13ZyYzzA.jpg",
-        "a": "2025",
-        "link": "https://drive.google.com/file/d/0Bx_XNf_ywrRCVzFBcGZrbUhvRjg/preview",
+        "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/tpmmKAMLrm4PKWFEUDwrXowtMNp.jpg",
+        "a": "1996",
+        "link": "https://drive.google.com/file/d/162zBGM5T0YbWI9Am6k5sfi7xuPx0PJ3k/preview",
         "tags": "DUB",
-        "n": 0
+        "n": 0,
+        "link2": "https://u.pcloud.link/publink/show?code=XZe7ODJZg9oNkJBm51JOpf1gGMrURmYr3OAYDTvXbXIdMkNmzkKy"
     },
     {
         "t": "ON THE 12TH DATE OF CHRISTMAS",
@@ -32342,9 +32374,10 @@ filmes = [
         "t": "O IMPÉRIO DOS SENTIDOS - IN THE REALM OF THE SENSES",
         "c": "https://image.tmdb.org/t/p/w300/nnOvs5nFTdYa33eCREMwDniPbm9.jpg",
         "a": "1976",
-        "link": "https://drive.google.com/file/d/1e7k7fmpwJk_JQujdZRPqRs_sUTaM14FS/preview",
+        "link": "https://drive.google.com/file/d/11MxcYlsJNtcoj54Ctx1EIWM8nkMB-o9N/preview",
         "tags": "LEG",
-        "n": 0
+        "n": 0,
+        "link2": "https://u.pcloud.link/publink/show?code=XZmKEDJZuMdPNmADzp76rrpFjz7q55J3UfOnWIHcScC1ILq1szSb"
     },
     {
         "t": "O DIA DO TERROR",
@@ -33166,9 +33199,10 @@ filmes = [
         "t": "MONTANA MAVERICKS",
         "c": "https://image.tmdb.org/t/p/w300/hPqoEKCSlImD2JIBf6uWMsU3Gag.jpg",
         "a": "2025",
-        "link": "https://drive.google.com/file/d/10kfv0b5pyFDaXXbHIwgVv5v0LmCcKhP9/preview",
+        "link": "https://drive.google.com/file/d/1g60wW8Yx30AgjckiuvaKB8b1N3Cbe8sT/preview",
         "tags": "LEG",
-        "n": 0
+        "n": 0,
+        "link2": "https://u.pcloud.link/publink/show?code=XZ9bEDJZ6sKvTt0a8zXXr9p7Smp0Wz6Y9z437kDrSC80OfsDA0eV"
     },
     {
         "t": "A MAGIA DO NATAL EVERY CHRISTMAS HAS A STORY CHRISTMAS MAKEOVER",
@@ -33598,6 +33632,24 @@ filmes = [
         "link": "https://drive.google.com/file/d/1H6f7v8KtEKUh9ebycJBi2yxuLasP76hg/preview",
         "link2": "https://u.pcloud.link/publink/show?code=XZNynDJZcJBbjUghOv55VE26lqBIVVYU2jUPgk2k8BlbrioPKSPR",
         "tags": "DUAL",
+        "n": 0
+    },
+    {
+        "t": "ENOLA HOLMES 3",
+        "c": "https://image.tmdb.org/t/p/w300/dxqsd2iYZGzZafGxFWbHaDFACMp.jpg",
+        "a": "2026",
+        "link": "https://drive.google.com/file/d/1-iGqh0ennRSwV1vAQLnEFaujYJYx3LEl/preview",
+        "link2": "https://u.pcloud.link/publink/show?code=XZ5e2WJZ62a3cuhEMsmqR9LkVdXJm8Y8jbDy",
+        "tags": "DUAL",
+        "n": 0
+    },
+    {
+        "t": "FOOTLOOSE",
+        "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/jc4lpRBnxWRT99iJZGiDNOKV1G9.jpg",
+        "a": "2011",
+        "link": "https://drive.google.com/file/d/1oFIDfGFqjqxItMBJR24Tr6QGTsQ-s48F/preview",
+        "link2": "https://u.pcloud.link/publink/show?code=XZdWDWJZi28oLTPWhNyEzHNMgNlnJhHQwFkX",
+        "tags": "DUB",
         "n": 0
     }
 ];
