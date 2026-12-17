@@ -33665,8 +33665,8 @@ filmes = [
     },
     {
         "t": "UM MISTERIO DE AURORA TEAGARDEN SOMETHING NEW",
-        "c": "https://placehold.jp/24/111111/ffffff/300x450.png?text=Sem%20Capa",
-        "a": "----",
+        "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/cGyAejFbRCctTMt74hK4aExzsKn.jpg",
+        "a": "2023",
         "link": "https://drive.google.com/file/d/14VgUL9OggsNFnl6yXIL6gS3DenEksHTB/preview",
         "link2": "https://u.pcloud.link/publink/show?code=XZjmADJZ1wWw9wC6A80QdsLzxbFpX4UThlAeNyRaypUO0dhKKjbb",
         "tags": "LEG",
@@ -33674,8 +33674,8 @@ filmes = [
     },
     {
         "t": "UM MISTERIO DE AURORA TEAGARDEN A LESSON IN MURDER",
-        "c": "https://placehold.jp/24/111111/ffffff/300x450.png?text=Sem%20Capa",
-        "a": "----",
+        "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/66VwqNmaJ2m0CzGDPQx6I4f5DZx.jpg",
+        "a": "2024",
         "link": "https://drive.google.com/file/d/13d2Ay-MGFXt9q1i45qApOhjIEsdi1Ru1/preview",
         "link2": "https://u.pcloud.link/publink/show?code=XZcSADJZWMxmNH2Afd84TGlzuME2obcImExw5in8YiYazou0bzCF",
         "tags": "LEG",
@@ -33683,8 +33683,8 @@ filmes = [
     },
     {
         "t": "UM MISTERIO DE AURORA TEAGARDEN DEATH AT THE DINER",
-        "c": "https://image.tmdb.org/t/p/w300/2xQsXF9cKziTIfPtC6yfLhfKOWL.jpg",
-        "a": "2021",
+        "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/kQ1Ibco3QdvW4hqEDG5S8mbigPz.jpg",
+        "a": "2024",
         "link": "https://drive.google.com/file/d/1Of332gbfJkKE37pIsU08P227hI50oxkW/preview",
         "link2": "https://u.pcloud.link/publink/show?code=XZesADJZ8h6Fd55asob9TOa7DiNTIfokaz7AAteBYQOzk7dv8ekJ",
         "tags": "LEG",
