@@ -292,7 +292,7 @@
 <div id="chegada-final" style="text-align: center; padding: 50px; clear: both;">--- FIM DA OPÇÃO PESQUISADA ---</div>
 
 <script src="dados_v2.js?v=202611082047"></script>
-<script src="series_acervo.js?v=202612171729"></script>
+<script src="series_acervo.js?v=202612171748"></script>
 
 <script>
 let fonteDados = [];    
@@ -316,6 +316,22 @@ function gerarLetras() {
     });
 }
 
+function obterTotalExibido() {
+    if (fonteDados === (typeof series !== 'undefined' ? series : [])) {
+        const seriesUnicas = new Set(
+            listaAtual.map(item =>
+                String(item.t || '')
+                    .toLowerCase()
+                    .replace(/\s+/g, ' ')
+                    .replace(/\s*(?:-\s*)?(?:\d+\/\d+|\d+\s*[ªº]?\s*temporada|temporada\s*\d+|t\s*\d{1,2}|s\s*\d{1,2}|\d{1,2})$/i, '')
+                    .trim()
+            )
+        );
+        return seriesUnicas.size;
+    }
+    return listaAtual.length;
+}
+
 function renderizar(itens, anexar = false) {
     const container = document.getElementById("lista");
     const contador = document.getElementById("contador");
@@ -323,7 +339,7 @@ function renderizar(itens, anexar = false) {
     if (!anexar) container.innerHTML = ""; 
 
     if (contador) {
-        contador.innerText = "Total: " + listaAtual.length + " encontrados";
+        contador.innerText = "Total: " + obterTotalExibido() + " encontrados";
     }
 
     itens.forEach(item => {
@@ -571,3 +587,10 @@ document.addEventListener('DOMContentLoaded', function() {
 </script>
 </body>
 </html>
+```[cite: 32]
+
+### O que foi ajustado aqui
+* A função `obterTotalExibido()` calcula a contagem de títulos distintos apenas quando a aba ativa é **Séries**, removendo indicações finais de temporada (como `1`, `2`, `3`, `temporada 1`, `t01`, `s01`)[cite: 31, 32].
+* Todos os cartões, capas e botões continuam a ser renderizados normalmente a partir de `listaAtual`[cite: 32].
+
+Guarda o `index.html`, recarrega a página no navegador e muda para **Séries** — como ficou o contador no topo agora[cite: 32]?
