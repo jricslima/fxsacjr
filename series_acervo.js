@@ -49,11 +49,7 @@ var series = [
         "c": "https://i.pinimg.com/originals/25/b5/79/25b579cae257bb431481a9f69b2be32c.jpg",
         "link": "https://replayoutv.comunidades.net/gemini-man"
     },
-    {
-        "t": "Holocausto 1978",
-        "c": "https://i.pinimg.com/736x/a8/56/32/a85632c7b348984af4aa08fb85b215cc.jpg",
-        "link": "https://replayoutv.comunidades.net/holocausto-1978-serie-tv"
-    },
+    { "t": "Holocausto 1978", "c": "https://i.pinimg.com/736x/a8/56/32/a85632c7b348984af4aa08fb85b215cc.jpg", "link": "https://ok.ru/video/c80178871" },
     {
         "t": "Houdini",
         "c": "https://i.pinimg.com/originals/8d/42/80/8d4280076133f47452257f775f059e1b.jpg",
@@ -69,11 +65,7 @@ var series = [
         "c": "https://img.comunidades.net/rep/replayoutv/geug1.1.jpg",
         "link": "https://replayoutv.comunidades.net/jeannie-e-um-genio-1-temporada-completa"
     },
-    {
-        "t": "Jessica Jones",
-        "c": "https://img.comunidades.net/rep/replayoutv/jessica_jones.png",
-        "link": "https://replayoutv.comunidades.net/jessica-jones-temporada-completa"
-    },
+    { "t": "Jessica Jones 1", "c": "https://img.comunidades.net/rep/replayoutv/jessica_jones.png", "link": "https://mega.nz/folder/zYoQAbST#RgHlHMBbaLkXquYgKdawsg" },
     {
         "t": "Jornada Nas Estrelas",
         "c": "https://img.comunidades.net/rep/replayoutv/1TEMP1.jpg",
@@ -180,11 +172,7 @@ var series = [
         "c": "https://www.themoviedb.org/t/p/w600_and_h900_bestv2/tQOnl1PHlpEGAYnWmLwM95yfagE.jpg",
         "link": "https://replayoutv.comunidades.net/signed-sealed-delivered"
     },
-    {
-        "t": "Taken",
-        "c": "https://i.pinimg.com/originals/d0/04/dd/d004dda737b8bc83a337053eb2e2f89e.jpg",
-        "link": "https://replayoutv.comunidades.net/taken-2002"
-    },
+    { "t": "Taken", "c": "https://i.pinimg.com/originals/d0/04/dd/d004dda737b8bc83a337053eb2e2f89e.jpg", "link": "https://ok.ru/video/c80180663" },
     { "t": "Terra de Gigantes", "c": "https://img.comunidades.net/rep/replayoutv/terra_de_gigantes1.jpg", "link": "http://replayoutv.comunidades.net/terra-de-gigantes-1-temporada-completa" },
     { "t": "The Chosen", "c": "https://img.comunidades.net/rep/replayoutv/The_Chosen.jpg", "link": "https://replayoutv.comunidades.net/the-chosen-serie-tv" },
     {
@@ -196,11 +184,7 @@ var series = [
     { "t": "VIAGEM AO FUNDO DO MAR", "c": "https://i.pinimg.com/originals/5e/fd/7f/5efd7f46c6a6a11ffdae9a358fcf9158.jpg", "link": "https://replayoutv.comunidades.net/viagem-ao-fundo-do-mar-1-temporada" },
     { "t": "ZORRO", "c": "https://i.pinimg.com/originals/ec/d1/06/ecd10650e566231c561d20466270d6bc.png", "link": "https://replayoutv.comunidades.net/zorro-1-temporada" },
     { "t": "A BELA E A FERA 1987", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/vPAEPR7jiugyOPyf2turnQ329Qk.jpg", "link": "https://ok.ru/video/c3191227" },
-    {
-        "t": "JASPION",
-        "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/5mdeUBc5hQX8NrTCerfAUim7XY0.jpg",
-        "link": "https://mega.nz/folder/uBBV2SSR#2aMR0hTu7JrheKl1aa9Lhw"
-    },
+    { "t": "JASPION", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/5mdeUBc5hQX8NrTCerfAUim7XY0.jpg", "link": "https://mega.nz/folder/uBBV2SSR#2aMR0hTu7JrheKl1aa9Lhw" },
     {
         "t": "ORGULHO E PRECONCEITO 1980",
         "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/jXj1uEJgPToJmG4bq1mIZeghyv3.jpg",
