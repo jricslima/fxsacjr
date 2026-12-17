@@ -292,7 +292,7 @@
 <div id="chegada-final" style="text-align: center; padding: 50px; clear: both;">--- FIM DA OPÇÃO PESQUISADA ---</div>
 
 <script src="dados_v2.js?v=202611082047"></script>
-<script src="series_acervo.js?v=202612171756"></script>
+<script src="series_acervo.js?v=202612171826"></script>
 
 <script>
 let fonteDados = [];    
@@ -316,16 +316,20 @@ function gerarLetras() {
     });
 }
 
+function normalizarTituloSerieJS(titulo) {
+    return String(titulo || '')
+        .toLowerCase()
+        .replace(/\s+/g, ' ')
+        .replace(/\s*(?:[-–:]\s*)?(?:\d+\/\d+|\d+\s*[ªº]?\s*temporada|temporada\s*\d+|parte?\s*\d+|t\s*\d{1,2}|s\s*\d{1,2})$/i, '')
+        .replace(/(?<!\d{2})\s+\d{1,2}$/, '')
+        .replace(/\s+/g, ' ')
+        .trim();
+}
+
 function obterTotalExibido() {
     if (fonteDados === (typeof series !== 'undefined' ? series : [])) {
         const seriesUnicas = new Set(
-            listaAtual.map(item =>
-                String(item.t || '')
-                    .toLowerCase()
-                    .replace(/\s+/g, ' ')
-                    .replace(/\s*(?:[-–:]\s*)?(?:\d+\/\d+|\d+\s*[ªº]?\s*temporada|temporada\s*\d+|parte?\s*\d+|t\s*\d{1,2}|s\s*\d{1,2}|\d{1,2})$/i, '')
-                    .trim()
-            )
+            listaAtual.map(item => normalizarTituloSerieJS(item.t))
         );
         return seriesUnicas.size;
     }
