@@ -5477,9 +5477,10 @@ filmes = [
         "t": "AMIGAS COM DINHEIRO",
         "c": "https://image.tmdb.org/t/p/w300/nsP16a52su1wDwZlj9O48BW8XwY.jpg",
         "a": "2006",
-        "link": "https://drive.google.com/file/d/0BzzI0KIFkOnudTBCVVEyaU1MdG8/preview",
-        "tags": "DUB",
-        "n": 0
+        "link": "https://drive.google.com/file/d/1wndFGV3ecjFMwED4gjLKntLjHUa8CVpr/preview",
+        "tags": "DUAL",
+        "n": 0,
+        "link2": "https://u.pcloud.link/publink/show?code=XZpgq1JZwUK2TcrWoszmyDOaVKxjmjxHdCoPN24D5rH1SRfnBBEm"
     },
     {
         "t": "AMIGO IMAGINÁRIO",
