@@ -40,11 +40,6 @@ var series = [
         "link": "https://replayoutv.comunidades.net/cold-case-1-temporada"
     },
     {
-        "t": "Galactica - Astronave de Combate",
-        "c": "https://img.comunidades.net/rep/replayoutv/galactica_d_1_dublada.jpg",
-        "link": "https://replayoutv.comunidades.net/galactica-astronave-de-combate"
-    },
-    {
         "t": "Gemini Man",
         "c": "https://i.pinimg.com/originals/25/b5/79/25b579cae257bb431481a9f69b2be32c.jpg",
         "link": "https://replayoutv.comunidades.net/gemini-man"
