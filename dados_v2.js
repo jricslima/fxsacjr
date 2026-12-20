@@ -14542,7 +14542,7 @@ filmes = [
         "t": "JOGO PERVERSO BLUE STEEL",
         "c": "https://image.tmdb.org/t/p/w300/qXoESA5tfxmCZjIhjiyLX5rjUyT.jpg",
         "a": "1990",
-        "link": "https://drive.google.com/drive/folders/11LOmIEBuZExvDiBFKB7K06CHs_CV1quQ?usp=drive_open",
+        "link": "https://drive.google.com/file/d/13XLVIZm8OO0dV9M0kYjrJEDezHl3NPDH/preview",
         "tags": "DUB",
         "n": 0
     },
