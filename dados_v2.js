@@ -6045,15 +6045,6 @@ filmes = [
         "n": 0
     },
     {
-        "t": "ANJOS CAÍDOS 1",
-        "c": "https://image.tmdb.org/t/p/w300/wUHhsgnIAmquheKibowiRKq4T2s.jpg",
-        "a": "2006",
-        "link": "https://drive.google.com/file/d/10gUyztX_-ry-P_06-RnrINOHDJwKgx9m/preview",
-        "tags": "DUB",
-        "n": 0,
-        "link2": "https://www.themoviedb.org/t/p/w600_and_h900_face/bAyvqgi3RjQIPnt0CDInZ27opNK.jpg"
-    },
-    {
         "t": "ANJOS DA NOITE 2",
         "c": "https://image.tmdb.org/t/p/w300/psVdP3DDfDzNg0nl25UwBG4rWdw.jpg",
         "a": "2006",
@@ -33693,9 +33684,18 @@ filmes = [
         "n": 0
     },
     {
+        "t": "ANJOS CAÍDOS 1",
+        "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/bAyvqgi3RjQIPnt0CDInZ27opNK.jpg",
+        "a": "2006",
+        "link": "https://drive.google.com/file/d/10gUyztX_-ry-P_06-RnrINOHDJwKgx9m/preview",
+        "link2": "",
+        "tags": "DUB",
+        "n": 0
+    },
+    {
         "t": "ANJOS CAÍDOS 2",
-        "c": "https://image.tmdb.org/t/p/w300/fFFwzHDrmxUCtURuWYNdmVkgKPU.jpg",
-        "a": "2024",
+        "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/bAyvqgi3RjQIPnt0CDInZ27opNK.jpg",
+        "a": "2006",
         "link": "https://drive.google.com/file/d/1UzYo6JaSms9eZXgC6u_00YATriex4Lmy/preview",
         "link2": "",
         "tags": "DUB",
@@ -33703,8 +33703,8 @@ filmes = [
     },
     {
         "t": "ANJOS CAÍDOS 3",
-        "c": "https://placehold.jp/24/111111/ffffff/300x450.png?text=Sem%20Capa",
-        "a": "----",
+        "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/bAyvqgi3RjQIPnt0CDInZ27opNK.jpg",
+        "a": "2006",
         "link": "https://drive.google.com/file/d/1UU_rtfQjfE8hhHrFCZAsXtMZvGYKFmNu/preview",
         "link2": "",
         "tags": "DUB",
