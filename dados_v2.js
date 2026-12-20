@@ -14229,8 +14229,8 @@ filmes = [
         "t": "JESUS A HISTÓRIA DO NASCIMENTO",
         "c": "https://image.tmdb.org/t/p/w300/sqi3r1zvzhvDdxwwh4XnPEzos0m.jpg",
         "a": "2006",
-        "link": "https://drive.google.com/file/d/12vo5HhIavVqmmNJfBSlt3GDf8Ja-xJD9/preview",
-        "tags": "DUB",
+        "link": "https://drive.google.com/file/d/1ptsY0OG1hIHRaz4pV3EZ3f12XJJPT_8e/preview",
+        "tags": "DUAL",
         "n": 0
     },
     {
