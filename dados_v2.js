@@ -4662,7 +4662,7 @@ filmes = [
         "c": "https://www.themoviedb.org/t/p/w300/9tXM8AR7BZ8cu6JkI9FlBl98Vao.jpg",
         "a": "1987",
         "link": "https://drive.google.com/file/d/1Aa6KAeYL-bU9239yvmhW8q-hFuU87wm_/preview",
-        "tags": "HTTPS://WWW.THEMOVIEDB.ORG/T/P/W600_AND_H900_FACE/9TXM8AR7BZ8CU6JKI9FLBL98VAO.JPG",
+        "tags": "DUB",
         "n": 0
     },
     {
