@@ -9616,18 +9616,18 @@ filmes = [
         "n": 0
     },
     {
-        "t": "CYBORG 1",
-        "c": "https://image.tmdb.org/t/p/w300/mHvE9LhhlzMHOsiLhdtMBnYtZGx.jpg",
-        "a": "2016",
-        "link": "https://drive.google.com/drive/folders/1zotG27SDIg14nA1IresijE2_jBrUOmoh?usp=drive_open",
+        "t": "CYBORG - O DRAGÃO DO FUTURO",
+        "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/8xzjJo6aYnFand1WJTAhkj4j4GU.jpg",
+        "a": "1989",
+        "link": "https://drive.google.com/file/d/1hVbN7cXC6A2PmVXXOvd1-fWDB664ARHj/preview",
         "tags": "DUB",
         "n": 0
     },
     {
         "t": "CYBORG 2",
-        "c": "https://image.tmdb.org/t/p/w300/hYNJ4KNMVaVgR5JAqC5qlgbJEmJ.jpg",
+        "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/rEI2teCnLQmkjlBldoXOmxSNzzM.jpg",
         "a": "1993",
-        "link": "https://drive.google.com/drive/folders/1sZQuQRS7rEu3nJMefGbbZLbLVOBW0vSW?usp=drive_open",
+        "link": "https://drive.google.com/file/d/1hCRND865wj8eBGU3hSw71zKQOxSq0WzA/preview",
         "tags": "DUB",
         "n": 0
     },
