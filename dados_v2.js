@@ -14854,7 +14854,7 @@ filmes = [
         "t": "KITE ANJO DA VINGANÇA",
         "c": "https://image.tmdb.org/t/p/w300/bgTsTWdlvoz62ZNBO9PEnl4RoMq.jpg",
         "a": "2014",
-        "link": "https://drive.google.com/drive/folders/1TpFLaaWZxsIbI-WhI9xyvhs8Bqp7yrTr?usp=drive_open",
+        "link": "https://drive.google.com/file/d/1Xdh_7CGbEfqfzuo1Mp1QREk33-yuYfun/preview",
         "tags": "DUB",
         "n": 0
     },
