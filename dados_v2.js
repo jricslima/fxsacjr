@@ -27269,7 +27269,7 @@ filmes = [
         "t": "THOR RAGNAROK",
         "c": "https://image.tmdb.org/t/p/w300/2K45Fp6koAVoeeYS6aMb9BeNt4F.jpg",
         "a": "2017",
-        "link": "https://drive.google.com/drive/folders/15zflKTXUVVAIugZYZflQtJYtdK2mqsTK?usp=drive_open",
+        "link": "https://u.pcloud.link/publink/show?code=XZ7O0eJZ4YLLniXUasbj8mOYHGIBLzzAqvEC3FUThFPkzTF57NxL",
         "tags": "DUB",
         "n": 0
     },
