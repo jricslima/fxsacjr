@@ -17494,8 +17494,8 @@ filmes = [
         "t": "MY FAIR LADY MINHA BELA DAMA",
         "c": "https://image.tmdb.org/t/p/w300/lePZjXwcUHzQt5OA1VgUCE5ygRl.jpg",
         "a": "1964",
-        "link": "https://drive.google.com/drive/folders/1GnzV7twPltr9Ezhb44stVo6ysVqn3_pd?usp=drive_open",
-        "tags": "LEG",
+        "link": "https://u.pcloud.link/publink/show?code=XZdI0eJZVqNpv670l0YC5SFBY5Vaq75bbUFHjbOfJEkqtthxlzTS",
+        "tags": "DUAL",
         "n": 0
     },
     {
