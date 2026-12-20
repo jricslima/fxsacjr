@@ -17491,8 +17491,8 @@ filmes = [
         "n": 0
     },
     {
-        "t": "MY FAIR LADY MINHA BELA DAMA",
-        "c": "https://image.tmdb.org/t/p/w300/lePZjXwcUHzQt5OA1VgUCE5ygRl.jpg",
+        "t": "MINHA BELA DAMA - MY FAIR LADY",
+        "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/iWJFnvGmiZE3DTvbabadhOULyo.jpg",
         "a": "1964",
         "link": "https://u.pcloud.link/publink/show?code=XZdI0eJZVqNpv670l0YC5SFBY5Vaq75bbUFHjbOfJEkqtthxlzTS",
         "tags": "DUAL",
