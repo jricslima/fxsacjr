@@ -889,7 +889,7 @@ filmes = [
         "n": 0
     },
     {
-        "t": "A OCASIÃO FAZ O LADRÃO",
+        "t": "A OCASIÃO FAZ O LADRÃO",
         "c": "https://www.themoviedb.org/t/p/w300/24AOV0MR6NDhUJX7c19Ks5DjvVv.jpg",
         "a": "2010",
         "link": "https://drive.google.com/file/d/1H_94C1lAqAb7pxx4EnlScd51xlS6USR1/preview",
@@ -2404,9 +2404,10 @@ filmes = [
         "t": "ASTERÓIDE",
         "c": "https://www.themoviedb.org/t/p/w300/3YcoTSZ6ykconJnHEgXmJHYCy7Z.jpg",
         "a": "2021",
-        "link": "https://www.themoviedb.org/t/p/w300/3YcoTSZ6ykconJnHEgXmJHYCy7Z.jpg",
+        "link": "https://drive.google.com/file/d/12w9gL9_AReiyw4S8_AKuHcd4bYOunqod/preview",
         "tags": "DUB",
-        "n": 0
+        "n": 0,
+        "link2": "https://drive.google.com/file/d/1dNZsqhNl6qdkcgtJjjE8WPTcpCAu5oAh/preview"
     },
     {
         "t": "A VIDA PODE MUDAR",
@@ -7805,7 +7806,7 @@ filmes = [
         "n": 0
     },
     {
-        "t": "CINDERELA E O PRÍNCIPE SECRETO",
+        "t": "CINDERELA E O PRÍNCIPE SECRETO",
         "c": "https://www.themoviedb.org/t/p/w300/caMtietnPdDz8EHSgH3nzijhEws.jpg",
         "a": "2018",
         "link": "https://drive.google.com/file/d/11ajuUZOj8egtv_-B9w_6Nxkk6fSZ_mqi/preview",
