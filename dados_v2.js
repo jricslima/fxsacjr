@@ -13736,8 +13736,8 @@ filmes = [
         "t": "HOMEM DE PALHA",
         "c": "https://image.tmdb.org/t/p/w300/2eDub2VaMdy8mntxwGTE63g388q.jpg",
         "a": "1973",
-        "link": "https://drive.google.com/drive/folders/1leFzTSP9K_aeSCZS-qIVxBAmP43lrcmE?usp=drive_open",
-        "tags": "DUB",
+        "link": "https://drive.google.com/file/d/126sMjmX1CzrrZVCGFYi6I6bx5dNrqExu/preview",
+        "tags": "DUAL",
         "n": 0
     },
     {
