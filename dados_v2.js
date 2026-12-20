@@ -16624,10 +16624,10 @@ filmes = [
         "n": 0
     },
     {
-        "t": "MASSACRE IN DINOSAUR VALLEY",
+        "t": "PERDIDOS NO VALE DOS DINOSSAUROS",
         "c": "https://image.tmdb.org/t/p/w300/uz1029WdB5XTdp1QmM6lr41CqZq.jpg",
         "a": "1985",
-        "link": "https://drive.google.com/drive/folders/11z3dra5af9hwcxVnKPMnWNMvQ9vmeS9O?usp=drive_open",
+        "link": "https://drive.google.com/file/d/1djEwIlXEk2gobYYPtKgOZyOJ8-puNt6y/preview",
         "tags": "DUB",
         "n": 0
     },
