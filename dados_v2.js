@@ -11814,10 +11814,10 @@ filmes = [
         "n": 0
     },
     {
-        "t": "ENCANTADA D",
+        "t": "ENCANTADA",
         "c": "https://image.tmdb.org/t/p/w300/m6EvJJIvm7rHISqPM4tIY6EX0O2.jpg",
-        "a": "1983",
-        "link": "http://bit.ly/2Enoj4&nbsp;",
+        "a": "2007",
+        "link": "https://drive.google.com/file/d/11w_Hmc5yxmaDfdCCPgyZsupaO5yKhOnQ/preview",
         "tags": "DUB",
         "n": 0
     },
