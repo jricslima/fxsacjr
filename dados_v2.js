@@ -14445,8 +14445,8 @@ filmes = [
         "t": "JERRY MAGUIRE A GRANDE VIRADA",
         "c": "https://image.tmdb.org/t/p/w300/15hzyOCCiPbSQkgtUr4sdOJjQwO.jpg",
         "a": "1996",
-        "link": "https://drive.google.com/drive/folders/0B9yioP60C30RZjBfOXNIQ1VQaTg?resourcekey=0-qWxii4Bc3Nj0EoUZ0ld2Tw&usp=sharing",
-        "tags": "DUB",
+        "link": "https://drive.google.com/file/d/1r2V759WuDWl0AETmYH-XAxdHkjbkpD9V/preview",
+        "tags": "DUAL",
         "n": 0
     },
     {
