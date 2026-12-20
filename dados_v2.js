@@ -4550,7 +4550,7 @@ filmes = [
         "c": "https://www.themoviedb.org/t/p/w300/9lZd2rV8Jgupu2bGTVgahKj5Gvc.jpg",
         "a": "2023",
         "link": "https://drive.google.com/file/d/1A3cXdnv3PIlozV3Cb7-biLKF7ENgiV94/preview",
-        "tags": "HTTPS://WWW.THEMOVIEDB.ORG/T/P/W600_AND_H900_FACE/9LZD2RV8JGUPU2BGTVGAHKJ5GVC.JPG",
+        "tags": "DUB",
         "n": 0
     },
     {
