@@ -29,7 +29,7 @@ var series = [
         "c": "https://i.pinimg.com/originals/c9/ba/9a/c9ba9a9a2be60bc6e5bc465ea9a4197f.jpg",
         "link": "https://replayoutv.comunidades.net/batman"
     },
-    { "t": "Casa de Davi", "c": "https://i.pinimg.com/736x/c6/3a/4a/c63a4a59a1b748f8c0a00453795f2429.jpg", "link": "https://ok.ru/video/c80846519" },
+    { "t": "Casa de Davi", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/sOhUmdY6xoniIjGzFCD0Zf56u3s.jpg", "link": "https://ok.ru/video/c80846519" },
     {
         "t": "Cold Case",
         "c": "https://img.comunidades.net/rep/replayoutv/cold_1.jpg",
