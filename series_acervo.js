@@ -1,29 +1,13 @@
 var series = [
-    {
-        "t": "A Bíblia",
-        "c": "https://i.pinimg.com/736x/af/73/6f/af736fbb8c85bcacb890be889aab215a.jpg",
-        "link": "https://replayoutv.comunidades.net/a-biblia"
-    },
-    {
-        "t": "A Feiticeira",
-        "c": "https://i.pinimg.com/originals/0b/d7/1e/0bd71efb1308fc406e88ea5f1f8a16d1.jpg",
-        "link": "https://replayoutv.comunidades.net/a-feiticeira"
-    },
-    {
-        "t": "A Mulher Biônica",
-        "c": "https://i.pinimg.com/originals/5a/6a/35/5a6a3546c65abb5ff0a26c9fa7ab53cb.jpg",
-        "link": "https://replayoutv.comunidades.net/a-mulher-bionica"
-    },
+    { "t": "A Bíblia", "c": "https://i.pinimg.com/736x/af/73/6f/af736fbb8c85bcacb890be889aab215a.jpg", "link": "https://ok.ru/video/c80822199" },
+    { "t": "A Feiticeira", "c": "https://i.pinimg.com/originals/0b/d7/1e/0bd71efb1308fc406e88ea5f1f8a16d1.jpg", "link": "https://ok.ru/video/c67346016" },
+    { "t": "A Mulher Biônica", "c": "https://i.pinimg.com/originals/5a/6a/35/5a6a3546c65abb5ff0a26c9fa7ab53cb.jpg", "link": "https://ok.ru/video/c17438477" },
     {
         "t": "Agente 86",
         "c": "https://i.pinimg.com/originals/a4/0c/f7/a40cf7094b7ff50d3f351f890e2d804c.jpg",
         "link": "https://replayoutv.comunidades.net/agente-86"
     },
-    {
-        "t": "Batlestar Galactica",
-        "c": "https://i.pinimg.com/originals/3c/c7/0d/3cc70d85b6e36dbe5b15c25903b03115.jpg",
-        "link": "https://replayoutv.comunidades.net/batlestar-galactica"
-    },
+    { "t": "Batlestar Galactica", "c": "https://i.pinimg.com/originals/3c/c7/0d/3cc70d85b6e36dbe5b15c25903b03115.jpg", "link": "https://drive.google.com/drive/folders/0B0E6dWRRFYg4cm5MQ2VaX2ZBRXc?resourcekey=0-UgBYjSAIW0oh5x_d9BeyKw" },
     {
         "t": "Batman",
         "c": "https://i.pinimg.com/originals/c9/ba/9a/c9ba9a9a2be60bc6e5bc465ea9a4197f.jpg",
@@ -77,11 +61,7 @@ var series = [
         "c": "https://www.themoviedb.org/t/p/w600_and_h900_bestv2/agSYE5U98pz8OLNI6C6d2NQvn6h.jpg",
         "link": "https://replayoutv.comunidades.net/love-comes-softly"
     },
-    {
-        "t": "Melissa & Joey",
-        "c": "https://i.pinimg.com/originals/32/4c/38/324c3891faea7da4c4b9cde4b59054f2.webp",
-        "link": "https://replayoutv.comunidades.net/melissa-joey"
-    },
+    { "t": "Melissa & Joey", "c": "https://i.pinimg.com/originals/32/4c/38/324c3891faea7da4c4b9cde4b59054f2.webp", "link": "https://ok.ru/video/7507727354551" },
     {
         "t": "Mentre ero via",
         "c": "https://i.pinimg.com/originals/70/d6/4a/70d64a1df6d95378f4de53afc44af6d9.png",
@@ -157,7 +137,7 @@ var series = [
         "c": "https://img.comunidades.net/rep/replayoutv/perdidosnoespa_o.jpg",
         "link": "https://replayoutv.comunidades.net/perdidos-no-espaco-1-temporada"
     },
-    { "t": "Project U.F.O.", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/4tcxzCvi2deIoLFi2MVC8EtqIuM.jpg", "link": "https://replayoutv.comunidades.net/project-ufo" },
+    { "t": "Project U.F.O.", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/4tcxzCvi2deIoLFi2MVC8EtqIuM.jpg", "link": "https://drive.google.com/drive/folders/0Bz_CKohF6MLfNXFsMGIxWXNQZ2M?resourcekey=0-tEhk4X0qk_aOxZz0LnFWLA" },
     {
         "t": "Signed Sealed Delivered",
         "c": "https://www.themoviedb.org/t/p/w600_and_h900_bestv2/tQOnl1PHlpEGAYnWmLwM95yfagE.jpg",
@@ -198,7 +178,7 @@ var series = [
     },
     { "t": "ULTRASEVEN", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/1AZiI4FJlGmAcp5lvLMZk16xaU4.jpg", "link": "https://drive.google.com/drive/folders/0BynNnqICTkBANmlMd2FzLUFnNnc?resourcekey=0-Y2Vqu7wv9BO80oAwSTk6Kw" },
     { "t": "YELLOWJACKETS", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/xRnGrn7Z7SC0KIBodocoU1QgDZF.jpg", "link": "https://drive.google.com/drive/folders/1saNEd0TM0AC4wQEIeKsfL5hh0XLM5r6E" },
-    { "t": "ASH VS. EVIL DEAD", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/zsX1atjvymc4CKu72jE400QJGzL.jpg", "link": "https://drive.google.com/drive/folders/1SDPNCMZi2Xrg2djptD61G3HD4nOLBCZY" },
+    { "t": "ASH VS. EVIL DEAD", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/zsX1atjvymc4CKu72jE400QJGzL.jpg", "link": "" },
     { "t": "A História de Deus com Morgan Freeman", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/mKyqyZdXZ985PJ3UsajZnqKUZ6q.jpg", "link": "https://ok.ru/video/c14791431" },
     { "t": "Guerra e Paz 1966", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/2cuxbaWZ8Sq5B2Iv6tL01nKhPqg.jpg", "link": "https://drive.google.com/drive/folders/1TuUPYJ23_iL2-f68ZOzyw-xH76CWE-N-" },
     { "t": "Little Dorrit 2008", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/sTHWNjit8JX7pBPOiFGjY5KoS0Z.jpg", "link": "https://drive.google.com/drive/folders/12bsJS9IPvtG3r83r0ix7LPNzmMGW5y8Z" },
