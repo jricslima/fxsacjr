@@ -10,11 +10,7 @@ var series = [
         "link": "https://replayoutv.comunidades.net/batman"
     },
     { "t": "Casa de Davi", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/sOhUmdY6xoniIjGzFCD0Zf56u3s.jpg", "link": "https://ok.ru/video/c80846519" },
-    {
-        "t": "Cold Case",
-        "c": "https://img.comunidades.net/rep/replayoutv/cold_1.jpg",
-        "link": "https://replayoutv.comunidades.net/cold-case-1-temporada"
-    },
+    { "t": "Cold Case", "c": "https://img.comunidades.net/rep/replayoutv/cold_1.jpg", "link": "cold-case" },
     {
         "t": "Gemini Man",
         "c": "https://i.pinimg.com/originals/25/b5/79/25b579cae257bb431481a9f69b2be32c.jpg",
