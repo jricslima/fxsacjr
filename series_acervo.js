@@ -28,7 +28,7 @@ var series = [
         "link": "https://replayoutv.comunidades.net/jane-a-virgem-serie-tv"
     },
     { "t": "Jeannie é Um Gênio", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/fWYdZVUi11Qwe7wKDNjhJPWvDPS.jpg", "link": "jeannie-e-um-genio.html" },
-    { "t": "Jessica Jones 1", "c": "https://img.comunidades.net/rep/replayoutv/jessica_jones.png", "link": "https://mega.nz/folder/zYoQAbST#RgHlHMBbaLkXquYgKdawsg" },
+    { "t": "Jessica Jones", "c": "https://i.pinimg.com/736x/b3/be/1b/b3be1bd830a49d0e6d28d7e83103373b.jpg", "link": "jessica-jones.html" },
     { "t": "Jornada Nas Estrelas", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/3b3qZtvE3bS3LS1DIK8ANruXZD7.jpg", "link": "jornada-nas-estrelas.html" },
     { "t": "Kung Fu", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/vUqmS40PRyAe3COHh7wHpDFnspC.jpg", "link": "kung-fu.html" },
     {
