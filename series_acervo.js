@@ -30,11 +30,7 @@ var series = [
     { "t": "Jeannie é Um Gênio", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/fWYdZVUi11Qwe7wKDNjhJPWvDPS.jpg", "link": "jeannie-e-um-genio.html" },
     { "t": "Jessica Jones 1", "c": "https://img.comunidades.net/rep/replayoutv/jessica_jones.png", "link": "https://mega.nz/folder/zYoQAbST#RgHlHMBbaLkXquYgKdawsg" },
     { "t": "Jornada Nas Estrelas", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/3b3qZtvE3bS3LS1DIK8ANruXZD7.jpg", "link": "jornada-nas-estrelas.html" },
-    {
-        "t": "Kung Fu",
-        "c": "https://img.comunidades.net/rep/replayoutv/SERIE_KUNG_FU_1_TEMPORADA_COMPLETA_11.jpg",
-        "link": "https://replayoutv.comunidades.net/kung-fu-1-temporada"
-    },
+    { "t": "Kung Fu", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/vUqmS40PRyAe3COHh7wHpDFnspC.jpg", "link": "kung-fu.html" },
     {
         "t": "Legend of the Seeker",
         "c": "https://i.pinimg.com/736x/d5/88/61/d58861db98dc0dc0b423da3f1da9e330.jpg",
