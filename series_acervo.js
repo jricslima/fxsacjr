@@ -2,11 +2,7 @@ var series = [
     { "t": "A Bíblia", "c": "https://i.pinimg.com/736x/af/73/6f/af736fbb8c85bcacb890be889aab215a.jpg", "link": "https://ok.ru/video/c80822199" },
     { "t": "A Feiticeira", "c": "https://i.pinimg.com/originals/0b/d7/1e/0bd71efb1308fc406e88ea5f1f8a16d1.jpg", "link": "https://ok.ru/video/c67346016" },
     { "t": "A Mulher Biônica", "c": "https://i.pinimg.com/originals/5a/6a/35/5a6a3546c65abb5ff0a26c9fa7ab53cb.jpg", "link": "https://ok.ru/video/c17438477" },
-    {
-        "t": "Agente 86",
-        "c": "https://i.pinimg.com/originals/a4/0c/f7/a40cf7094b7ff50d3f351f890e2d804c.jpg",
-        "link": "https://replayoutv.comunidades.net/agente-86"
-    },
+    { "t": "Agente 86", "c": "https://i.pinimg.com/originals/a4/0c/f7/a40cf7094b7ff50d3f351f890e2d804c.jpg", "link": "agente-86.html" },
     { "t": "Batlestar Galactica", "c": "https://i.pinimg.com/originals/3c/c7/0d/3cc70d85b6e36dbe5b15c25903b03115.jpg", "link": "https://drive.google.com/drive/folders/0B0E6dWRRFYg4cm5MQ2VaX2ZBRXc?resourcekey=0-UgBYjSAIW0oh5x_d9BeyKw" },
     {
         "t": "Batman",
