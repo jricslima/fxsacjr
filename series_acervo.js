@@ -29,11 +29,7 @@ var series = [
     },
     { "t": "Jeannie é Um Gênio", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/fWYdZVUi11Qwe7wKDNjhJPWvDPS.jpg", "link": "jeannie-e-um-genio.html" },
     { "t": "Jessica Jones 1", "c": "https://img.comunidades.net/rep/replayoutv/jessica_jones.png", "link": "https://mega.nz/folder/zYoQAbST#RgHlHMBbaLkXquYgKdawsg" },
-    {
-        "t": "Jornada Nas Estrelas",
-        "c": "https://img.comunidades.net/rep/replayoutv/1TEMP1.jpg",
-        "link": "https://replayoutv.comunidades.net/jornada-nas-estrelas-1-temporada"
-    },
+    { "t": "Jornada Nas Estrelas", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/3b3qZtvE3bS3LS1DIK8ANruXZD7.jpg", "link": "jornada-nas-estrelas.html" },
     {
         "t": "Kung Fu",
         "c": "https://img.comunidades.net/rep/replayoutv/SERIE_KUNG_FU_1_TEMPORADA_COMPLETA_11.jpg",
