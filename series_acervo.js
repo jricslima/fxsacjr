@@ -112,11 +112,7 @@ var series = [
         "c": "https://i.pinimg.com/originals/24/8b/54/248b545481fb17337d9baf4c405e091e.jpg",
         "link": "https://replayoutv.comunidades.net/os-misterios-de-aurora-teagarden"
     },
-    {
-        "t": "Perdidos no Espaço",
-        "c": "https://img.comunidades.net/rep/replayoutv/perdidosnoespa_o.jpg",
-        "link": "https://replayoutv.comunidades.net/perdidos-no-espaco-1-temporada"
-    },
+    { "t": "Perdidos no Espaço", "c": "https://i.pinimg.com/736x/cb/8f/97/cb8f977d70a095e76a84f545fa739e31.jpg", "link": "perdidos-no-espaco.html" },
     { "t": "Project U.F.O.", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/4tcxzCvi2deIoLFi2MVC8EtqIuM.jpg", "link": "https://drive.google.com/drive/folders/0Bz_CKohF6MLfNXFsMGIxWXNQZ2M?resourcekey=0-tEhk4X0qk_aOxZz0LnFWLA" },
     {
         "t": "Signed Sealed Delivered",
