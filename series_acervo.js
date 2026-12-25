@@ -27,11 +27,7 @@ var series = [
         "c": "https://www.themoviedb.org/t/p/w600_and_h900_bestv2/yuj4vOP87RxcJ8ApIwOJ0Q4tx75.jpg",
         "link": "https://replayoutv.comunidades.net/jane-a-virgem-serie-tv"
     },
-    {
-        "t": "Jeannie é Um Gênio",
-        "c": "https://img.comunidades.net/rep/replayoutv/geug1.1.jpg",
-        "link": "https://replayoutv.comunidades.net/jeannie-e-um-genio-1-temporada-completa"
-    },
+    { "t": "Jeannie é Um Gênio", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/fWYdZVUi11Qwe7wKDNjhJPWvDPS.jpg", "link": "jeannie-e-um-genio.html" },
     { "t": "Jessica Jones 1", "c": "https://img.comunidades.net/rep/replayoutv/jessica_jones.png", "link": "https://mega.nz/folder/zYoQAbST#RgHlHMBbaLkXquYgKdawsg" },
     {
         "t": "Jornada Nas Estrelas",
