@@ -159,7 +159,7 @@ var series = [
     { "t": "Guerra e Paz 1966", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/2cuxbaWZ8Sq5B2Iv6tL01nKhPqg.jpg", "link": "https://drive.google.com/drive/folders/1TuUPYJ23_iL2-f68ZOzyw-xH76CWE-N-" },
     { "t": "Little Dorrit 2008", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/sTHWNjit8JX7pBPOiFGjY5KoS0Z.jpg", "link": "https://drive.google.com/drive/folders/12bsJS9IPvtG3r83r0ix7LPNzmMGW5y8Z" },
     { "t": "Elisa di Rivombrosa", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/mz9U083ClJ47yGJdABLK0JgBHRD.jpg", "link": "https://ok.ru/video/c17390673" },
-    { "t": "UMA CINDERELA EM ROMA", "c": "https://m.media-amazon.com/images/M/MV5BNmJlMDA3MzQtZjFjNS00YTFhLTllMWMtMGUwN2I2NmU2ZDQ2XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg%22", "link": "https://drive.google.com/file/d/1AeEBme4Kl7byqMYhrT-iyh4TMlrokriq/view" },
+    { "t": "UMA CINDERELA EM ROMA", "c": "https://m.media-amazon.com/images/M/MV5BNmJlMDA3MzQtZjFjNS00YTFhLTllMWMtMGUwN2I2NmU2ZDQ2XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg%22", "link": "uma-cinderela-em-roma.html" },
     { "t": "Robô Gigante 1967", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/kLqjBFkHWYOQKL5fQs03pG1iGSt.jpg", "link": "https://drive.google.com/drive/folders/0B4WlaP9UqBqEWENSVVNWalBna3M?resourcekey=0-V9hcm1dCfVQje4Pr3heQmw&usp=sharing" },
     { "t": "Guerra e Paz  2016", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/vwnhS1lAnVXRmDmhMqecmtRLh6L.jpg", "link": "https://drive.google.com/drive/folders/1FNLoKbXSYVPq82I9dvfEyELNjpE7U1Dl" },
     { "t": "Os Pássaros Feridos 1983", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/kEMqoRE8tPw6Lyv1bsCeun3839z.jpg", "link": "https://drive.google.com/drive/folders/1jMedTibRYbk5V1KdpmDsbPc5EiEsh0Rm" },
