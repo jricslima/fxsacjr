@@ -17,7 +17,7 @@ filmes = [
     },
     {
         "t": "007 CASINO ROYALE",
-        "c": "https://image.tmdb.org/t/p/w300/lfOk6E07jTLZsxj0SoSoAmTqhk1.jpg",
+        "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/7b3qmLlvm2lvJ2gxsKQ42S3RTKR.jpg",
         "a": "2006",
         "link": "https://drive.google.com/file/d/1c5xCcHjzxMOU3tr2EqDQRW2544tGPTUG/preview",
         "tags": "DUAL",
