@@ -1,153 +1,145 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>V - Visitantes | Replayoutv 2.0</title>
-  <style>
-    :root {
-      --bg: #0f0f0f;
-      --card-bg: #1a1a1a;
-      --card-hover: #242424;
-      --accent: #e50914;
-      --text: #f5f5f5;
-      --muted: #b3b3b3;
-      --border: #2e2e2e;
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-      font-family: Arial, Helvetica, sans-serif;
-    }
-
-    body {
-      background-color: var(--bg);
-      color: var(--text);
-      min-height: 100vh;
-      padding: 24px 16px 48px;
-    }
-
-    .container {
-      max-width: 960px;
-      margin: 0 auto;
-    }
-
-    header {
-      text-align: center;
-      padding-bottom: 20px;
-      margin-bottom: 28px;
-      border-bottom: 2px solid var(--accent);
-    }
-
-    header h1 {
-      font-size: 2rem;
-      margin-bottom: 8px;
-      letter-spacing: 0.5px;
-    }
-
-    header p {
-      color: var(--muted);
-      font-size: 0.95rem;
-      margin-bottom: 14px;
-    }
-
-    .btn-voltar {
-      display: inline-block;
-      padding: 8px 18px;
-      background-color: var(--card-bg);
-      color: var(--text);
-      text-decoration: none;
-      border: 1px solid var(--border);
-      border-radius: 6px;
-      font-size: 0.9rem;
-      transition: background 0.2s, border-color 0.2s;
-    }
-
-    .btn-voltar:hover {
-      background-color: var(--card-hover);
-      border-color: var(--accent);
-    }
-
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 260px));
-      justify-content: center;
-      gap: 24px;
-    }
-
-    .card {
-      background-color: var(--card-bg);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      overflow: hidden;
-      text-align: center;
-      text-decoration: none;
-      color: var(--text);
-      transition: transform 0.2s, border-color 0.2s, background 0.2s;
-    }
-
-    .card:hover {
-      transform: translateY(-4px);
-      border-color: var(--accent);
-      background-color: var(--card-hover);
-    }
-
-    .card img {
-      width: 100%;
-      height: 320px;
-      object-fit: cover;
-      display: block;
-      background-color: #111;
-    }
-
-    .card-info {
-      padding: 14px 12px;
-    }
-
-    .card-info h2 {
-      font-size: 1.05rem;
-      margin-bottom: 6px;
-    }
-
-    .badge {
-      display: inline-block;
-      font-size: 0.78rem;
-      font-weight: bold;
-      padding: 4px 10px;
-      border-radius: 4px;
-      background-color: var(--accent);
-      color: #fff;
-      text-transform: uppercase;
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>V - Visitantes - Replayoutv</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            background-color: #141414;
+            color: #ffffff;
+            font-family: Arial, Helvetica, sans-serif;
+            padding: 20px;
+            text-align: center;
+        }
+        .topo {
+            max-width: 1100px;
+            margin: 0 auto 25px auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .btn-voltar {
+            display: inline-block;
+            background-color: #333333;
+            color: #ffffff;
+            text-decoration: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            font-size: 14px;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+        .btn-voltar:hover,
+        .btn-voltar:focus {
+            background-color: #e50914;
+            outline: 2px solid #ffffff;
+        }
+        h1 {
+            font-size: 28px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: #ffffff;
+        }
+        .subtitulo {
+            font-size: 14px;
+            color: #aaaaaa;
+            margin-top: 6px;
+        }
+        .grade {
+            max-width: 1100px;
+            margin: 0 auto;
+            font-size: 0;
+            text-align: center;
+        }
+        .card {
+            display: inline-block;
+            vertical-align: top;
+            width: 210px;
+            margin: 10px;
+            background-color: #222222;
+            border-radius: 6px;
+            overflow: hidden;
+            font-size: 14px;
+            text-align: center;
+            padding-bottom: 12px;
+        }
+        .card img {
+            width: 100%;
+            height: 295px;
+            object-fit: cover;
+            display: block;
+            border: 0;
+        }
+        .info {
+            padding: 10px 8px 0 8px;
+        }
+        .titulo {
+            font-size: 15px;
+            font-weight: bold;
+            color: #ffffff;
+            margin-bottom: 10px;
+        }
+        .btn-link {
+            display: block;
+            background-color: #e50914;
+            color: #ffffff;
+            text-decoration: none;
+            padding: 10px 6px;
+            border-radius: 4px;
+            font-size: 12px;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+        .btn-link:hover,
+        .btn-link:focus {
+            background-color: #ff1f2b;
+            outline: 2px solid #ffffff;
+        }
+        .capa-link {
+            display: block;
+        }
+        .capa-link:focus {
+            outline: 2px solid #e50914;
+        }
+    </style>
 </head>
 <body>
-  <div class="container">
-    <header>
-      <h1>V - Visitantes</h1>
-      <p>Selecione a temporada para abrir a pasta no Google Drive</p>
-      <a class="btn-voltar" href="javascript:history.back()">← Voltar ao Acervo</a>
-    </header>
 
-    <main class="grid">
-      <a class="card" href="https://drive.google.com/drive/folders/1d0RUpuvfHzZytPW9wx8wJUyDW3y7Os66?usp=sharing" target="_blank" rel="noopener noreferrer">
-        <img src="https://media.themoviedb.org/t/p/w130_and_h195_face/dyjdKlUVEOUvzXqnkaBctFFCMOT.jpg" alt="V - Visitantes - 1ª Temporada">
-        <div class="card-info">
-          <h2>1ª Temporada</h2>
-          <span class="badge">Google Drive</span>
-        </div>
-      </a>
+    <div class="topo">
+        <a href="index.html#series" class="btn-voltar">&larr; Voltar para o Acervo</a>
+        <h1>V - Visitantes</h1>
+        <div class="subtitulo">2 Temporadas Dispon&iacute;veis</div>
+    </div>
 
-      <a class="card" href="https://drive.google.com/drive/folders/1PsdoqVHR3g_Ex0-ovbEmBjjR1hrSWhA2?usp=sharing" target="_blank" rel="noopener noreferrer">
-        <img src="https://media.themoviedb.org/t/p/w130_and_h195_face/9pm6GDLLGfozNOzENrncgUsYhwn.jpg" alt="V - Visitantes - 2ª Temporada">
-        <div class="card-info">
-          <h2>2ª Temporada</h2>
-          <span class="badge">Google Drive</span>
+    <div class="grade">
+
+        <div class="card">
+            <a href="https://drive.google.com/drive/folders/1d0RUpuvfHzZytPW9wx8wJUyDW3y7Os66?usp=sharing" class="capa-link">
+                <img src="https://media.themoviedb.org/t/p/w130_and_h195_face/dyjdKlUVEOUvzXqnkaBctFFCMOT.jpg" alt="V - Visitantes - 1ª Temporada">
+            </a>
+            <div class="info">
+                <p class="titulo">1&ordf; Temporada</p>
+                <a href="https://drive.google.com/drive/folders/1d0RUpuvfHzZytPW9wx8wJUyDW3y7Os66?usp=sharing" class="btn-link">ASSISTIR DRIVE</a>
+            </div>
         </div>
-      </a>
-    </main>
-  </div>
+
+        <div class="card">
+            <a href="https://drive.google.com/drive/folders/1PsdoqVHR3g_Ex0-ovbEmBjjR1hrSWhA2?usp=sharing" class="capa-link">
+                <img src="https://media.themoviedb.org/t/p/w130_and_h195_face/9pm6GDLLGfozNOzENrncgUsYhwn.jpg" alt="V - Visitantes - 2ª Temporada">
+            </a>
+            <div class="info">
+                <p class="titulo">2&ordf; Temporada</p>
+                <a href="https://drive.google.com/drive/folders/1PsdoqVHR3g_Ex0-ovbEmBjjR1hrSWhA2?usp=sharing" class="btn-link">ASSISTIR DRIVE</a>
+            </div>
+        </div>
+
+    </div>
+
 </body>
 </html>
