@@ -10002,9 +10002,10 @@ filmes = [
         "t": "COMO SE FOSSE A PRIMEIRA VEZ",
         "c": "https://image.tmdb.org/t/p/w300/h0st50VJ755VG1kzSc2FgwtDHdk.jpg",
         "a": "2004",
-        "link": "https://ok.ru/video/1558479440567",
-        "tags": "DUB",
-        "n": 0
+        "link": "https://u.pcloud.link/publink/show?code=XZim4eJZJTMWfM0VqyR37bEllBDRAhofSBjBbRVNj0NkU5Sft7YJ",
+        "tags": "DUAL",
+        "n": 0,
+        "link2": "https://u.pcloud.link/publink/show?code=XZ4b4eJZpbfE7c0EkKhej9hNOje3I0bKqWIQ0pPuLgCa8p0c9B8B"
     },
     {
         "t": "COMO SER SOLTEIRA",
