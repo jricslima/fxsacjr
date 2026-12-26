@@ -122,11 +122,7 @@ var series = [
     { "t": "Taken", "c": "https://i.pinimg.com/originals/d0/04/dd/d004dda737b8bc83a337053eb2e2f89e.jpg", "link": "https://ok.ru/video/c80180663" },
     { "t": "Terra de Gigantes", "c": "https://img.comunidades.net/rep/replayoutv/terra_de_gigantes1.jpg", "link": "http://replayoutv.comunidades.net/terra-de-gigantes-1-temporada-completa" },
     { "t": "The Chosen", "c": "https://img.comunidades.net/rep/replayoutv/The_Chosen.jpg", "link": "https://replayoutv.comunidades.net/the-chosen-serie-tv" },
-    {
-        "t": "V - A Minissérie",
-        "c": "https://i.pinimg.com/originals/25/41/34/254134f01fbc1c57dfda06ac2ffbe6a5.jpg",
-        "link": "https://replayoutv.comunidades.net/v-a-minisserie"
-    },
+    { "t": "V - A Minissérie", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/mRr93xWBvalkX048gYxM9ElrCMi.jpg", "link": "v-a-minisserie.html" },
     { "t": "V - VISITANTES", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/u8NNr2hv6qitXOVF2PvJDzQEaFu.jpg", "link": "v-visitantes.html" },
     { "t": "VIAGEM AO FUNDO DO MAR", "c": "https://i.pinimg.com/originals/5e/fd/7f/5efd7f46c6a6a11ffdae9a358fcf9158.jpg", "link": "https://replayoutv.comunidades.net/viagem-ao-fundo-do-mar-1-temporada" },
     { "t": "ZORRO", "c": "https://i.pinimg.com/originals/ec/d1/06/ecd10650e566231c561d20466270d6bc.png", "link": "https://replayoutv.comunidades.net/zorro-1-temporada" },
