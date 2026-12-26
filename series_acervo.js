@@ -127,7 +127,7 @@ var series = [
         "c": "https://i.pinimg.com/originals/25/41/34/254134f01fbc1c57dfda06ac2ffbe6a5.jpg",
         "link": "https://replayoutv.comunidades.net/v-a-minisserie"
     },
-    { "t": "V - VISITANTES", "c": "https://i.pinimg.com/originals/6a/09/19/6a0919960af3b83accdc3b957ac7262e.jpg", "link": "https://drive.google.com/open?id=14gdYmQA5CmFdHsLKuKvmuI9Mz6IXnUg4" },
+    { "t": "V - VISITANTES", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/u8NNr2hv6qitXOVF2PvJDzQEaFu.jpg", "link": "v-visitantes.html" },
     { "t": "VIAGEM AO FUNDO DO MAR", "c": "https://i.pinimg.com/originals/5e/fd/7f/5efd7f46c6a6a11ffdae9a358fcf9158.jpg", "link": "https://replayoutv.comunidades.net/viagem-ao-fundo-do-mar-1-temporada" },
     { "t": "ZORRO", "c": "https://i.pinimg.com/originals/ec/d1/06/ecd10650e566231c561d20466270d6bc.png", "link": "https://replayoutv.comunidades.net/zorro-1-temporada" },
     { "t": "A BELA E A FERA 1987", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/vPAEPR7jiugyOPyf2turnQ329Qk.jpg", "link": "https://ok.ru/video/c3191227" },
