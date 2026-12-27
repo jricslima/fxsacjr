@@ -50,7 +50,7 @@ var series = [
         "c": "https://i.pinimg.com/originals/d0/dd/a7/d0dda74cdf6018363f1296f8489c1b47.jpg",
         "link": "https://replayoutv.comunidades.net/mulher-maravilha"
     },
-    { "t": "Nacional Kid", "c": "https://img.comunidades.net/rep/replayoutv/Nacional_Kid.jpg", "link": "https://drive.google.com/drive/folders/0B92HM7k37WcfaWpjOWRUV3BhbnM?resourcekey=0-dsQ1A01LEmLEiUk0W_Kg5A&usp=sharing" },
+    { "t": "Nacional Kid", "c": "https://i.pinimg.com/736x/4d/5c/11/4d5c11224a06a348b6d55952f0d0a669.jpg", "link": "https://drive.google.com/drive/folders/0B92HM7k37WcfaWpjOWRUV3BhbnM?resourcekey=0-dsQ1A01LEmLEiUk0W_Kg5A&usp=sharing" },
     { "t": "O DIÁRIO DE CARRIE 2013", "c": "https://image.tmdb.org/t/p/w600_and_h900_face/zsGa6WCmR7ASCWqszVGGz9Wzzrm.jpg", "link": "https://replayoutv.comunidades.net/o-diario-de-carrie" },
     {
         "t": "O Homem de Seis Milhões de Dólares",
