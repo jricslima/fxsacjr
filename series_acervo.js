@@ -28,11 +28,7 @@ var series = [
         "c": "https://i.pinimg.com/originals/8d/42/80/8d4280076133f47452257f775f059e1b.jpg",
         "link": "https://replayoutv.comunidades.net/houdini"
     },
-    {
-        "t": "Jane a Virgem",
-        "c": "https://www.themoviedb.org/t/p/w600_and_h900_bestv2/yuj4vOP87RxcJ8ApIwOJ0Q4tx75.jpg",
-        "link": "https://replayoutv.comunidades.net/jane-a-virgem-serie-tv"
-    },
+    { "t": "Jane a Virgem", "c": "https://www.themoviedb.org/t/p/w600_and_h900_bestv2/yuj4vOP87RxcJ8ApIwOJ0Q4tx75.jpg", "link": "https://www.redecanais.am/jane-a-virgem-lista-de-episodios_7a41aef7e.html" },
     { "t": "JASPION", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/5mdeUBc5hQX8NrTCerfAUim7XY0.jpg", "link": "https://mega.nz/folder/uBBV2SSR#2aMR0hTu7JrheKl1aa9Lhw" },
     { "t": "Jeannie é Um Gênio", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/fWYdZVUi11Qwe7wKDNjhJPWvDPS.jpg", "link": "jeannie-e-um-genio.html" },
     { "t": "Jessica Jones", "c": "https://i.pinimg.com/736x/b3/be/1b/b3be1bd830a49d0e6d28d7e83103373b.jpg", "link": "jessica-jones.html" },
