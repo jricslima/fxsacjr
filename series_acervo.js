@@ -17,7 +17,7 @@ var series = [
     { "t": "Cold Case", "c": "https://img.comunidades.net/rep/replayoutv/cold_1.jpg", "link": "cold-case.html" },
     { "t": "Elisa di Rivombrosa", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/mz9U083ClJ47yGJdABLK0JgBHRD.jpg", "link": "https://ok.ru/video/c17390673" },
     { "t": "EXPEDIÇÃO RIO DOC TV", "c": "https://i.pinimg.com/originals/89/fc/0b/89fc0b4ccf54fb05e869d392b9c57ecd.jpg", "link": "https://replayoutv.comunidades.net/expedicao-rio-16" },
-    { "t": "GALACTICA 1978", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/27jl4H9PauenZlmVBbOO1pr1lGf.jpg", "link": "https://drive.google.com/drive/folders/0B5De3LnS2TDAYnNDNkpGWnV6Wk0?resourcekey=0-Jvz-QZWDMaM6o8QT3_nnUw&usp=sharing" },
+    { "t": "GALACTICA - ASTRONAVE DE COMBATE", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/27jl4H9PauenZlmVBbOO1pr1lGf.jpg", "link": "galactica-astronave-de-combate.html" },
     {
         "t": "Gemini Man",
         "c": "https://i.pinimg.com/originals/25/b5/79/25b579cae257bb431481a9f69b2be32c.jpg",
