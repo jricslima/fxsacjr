@@ -32478,7 +32478,7 @@ filmes = [
     },
     {
         "t": "UMA CINDERELA EM ROMA 2/2",
-        "c": "https://placehold.jp/24/111111/ffffff/300x450.png?text=Sem%20Capa",
+        "c": "https://image.tmdb.org/t/p/w600_and_h900_face/ra9BmF5ZYVBuGqK6fMFexiexShg.jpg",
         "a": "2011",
         "link": "https://drive.google.com/file/d/1fcVAJ2NnJpNTDUitpSDGuvzk8yOAHiuG/preview",
         "link2": "",
