@@ -39,11 +39,7 @@ var series = [
     { "t": "Jesus de Nazaré 1977", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/n1NBkVmtADLRMky8iYwk2BbKYXp.jpg", "link": "https://drive.google.com/drive/folders/1mGae5wfUn9xAWON1NpkHzi-dUVx6NtGn" },
     { "t": "Jornada Nas Estrelas", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/3b3qZtvE3bS3LS1DIK8ANruXZD7.jpg", "link": "jornada-nas-estrelas.html" },
     { "t": "Kung Fu", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/vUqmS40PRyAe3COHh7wHpDFnspC.jpg", "link": "kung-fu.html" },
-    {
-        "t": "Legend of the Seeker",
-        "c": "https://i.pinimg.com/736x/d5/88/61/d58861db98dc0dc0b423da3f1da9e330.jpg",
-        "link": "https://replayoutv.comunidades.net/legend-of-the-seeker"
-    },
+    { "t": "Legend of the Seeker", "c": "https://i.pinimg.com/736x/d5/88/61/d58861db98dc0dc0b423da3f1da9e330.jpg", "link": "legend-of-the-seeker.html" },
     { "t": "Little Dorrit 2008", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/sTHWNjit8JX7pBPOiFGjY5KoS0Z.jpg", "link": "https://drive.google.com/drive/folders/12bsJS9IPvtG3r83r0ix7LPNzmMGW5y8Z" },
     {
         "t": "Love Comes Softly",
