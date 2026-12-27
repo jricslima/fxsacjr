@@ -105,11 +105,7 @@ var series = [
         "c": "https://i.pinimg.com/originals/84/4b/9f/844b9f73692524c71994665b795bbb4c.jpg",
         "link": "https://replayoutv.comunidades.net/o-mundo-e-dos-jovens"
     },
-    {
-        "t": "O Túnel do Tempo",
-        "c": "https://img.comunidades.net/rep/replayoutv/otuneldotempo.jpg",
-        "link": "https://replayoutv.comunidades.net/o-tunel-do-tempo-completo"
-    },
+    { "t": "O Túnel do Tempo", "c": "https://i.pinimg.com/736x/6c/50/66/6c50667df317c1244c06ec60e988495e.jpg", "link": "o-tunel-do-tempo.html" },
     {
         "t": "ORGULHO E PRECONCEITO 1980",
         "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/jXj1uEJgPToJmG4bq1mIZeghyv3.jpg",
