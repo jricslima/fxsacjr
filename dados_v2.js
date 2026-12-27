@@ -14487,14 +14487,6 @@ filmes = [
         "n": 0
     },
     {
-        "t": "GEMINI MAN PILOTO",
-        "c": "https://i.pinimg.com/originals/25/b5/79/25b579cae257bb431481a9f69b2be32c.jpg",
-        "a": "1976",
-        "link": "https://drive.google.com/file/d/1cHjIhhTmG19IamPUumQ7L9-9r5zarHvQ/preview",
-        "tags": "DUB",
-        "n": 0
-    },
-    {
         "t": "GENIE A MAGIA DO NATAL",
         "c": "https://image.tmdb.org/t/p/w300/dmI6i7sIdfUpKc3UXAN4UJQ5B9J.jpg",
         "a": "2023",
