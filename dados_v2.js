@@ -15291,14 +15291,6 @@ filmes = [
         "n": 0
     },
     {
-        "t": "HTTPS://M.MEDIA-AMAZON.COM/IMAGES/M/MV5BNMJLMDA3MZQTZJFJNS00YTFHLTLLMWMTMGUWN2I2NMU2ZDQ2XKEYXKFQCGC@._V1_FMJPG_UX1000_.JPG%22",
-        "c": "https://www.themoviedb.org/t/p/w300/ra9BmF5ZYVBuGqK6fMFexiexShg.jpg",
-        "a": "2011",
-        "link": "https://drive.google.com/file/d/1AeEBme4Kl7byqMYhrT-iyh4TMlrokriq/preview",
-        "tags": "DUB",
-        "n": 0
-    },
-    {
         "t": "HULK",
         "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/q5DpZHIhNJ93Wa4PqM9DwruGcgi.jpg",
         "a": "2003",
@@ -32477,10 +32469,19 @@ filmes = [
         "n": 0
     },
     {
+        "t": "UMA CINDERELA EM ROMA 1/2",
+        "c": "https://m.media-amazon.com/images/M/MV5BNmJlMDA3MzQtZjFjNS00YTFhLTllMWMtMGUwN2I2NmU2ZDQ2XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+        "a": "2011",
+        "link": "https://drive.google.com/file/d/1AeEBme4Kl7byqMYhrT-iyh4TMlrokriq/preview",
+        "tags": "DUB",
+        "n": 0
+    },
+    {
         "t": "UMA CINDERELA EM ROMA 2/2",
-        "c": "https://www.themoviedb.org/t/p/w300/ra9BmF5ZYVBuGqK6fMFexiexShg.jpg",
+        "c": "https://placehold.jp/24/111111/ffffff/300x450.png?text=Sem%20Capa",
         "a": "2011",
         "link": "https://drive.google.com/file/d/1fcVAJ2NnJpNTDUitpSDGuvzk8yOAHiuG/preview",
+        "link2": "",
         "tags": "DUB",
         "n": 0
     },
