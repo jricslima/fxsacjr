@@ -18,11 +18,7 @@ var series = [
     { "t": "Elisa di Rivombrosa", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/mz9U083ClJ47yGJdABLK0JgBHRD.jpg", "link": "https://ok.ru/video/c17390673" },
     { "t": "EXPEDIÇÃO RIO DOC TV", "c": "https://i.pinimg.com/originals/89/fc/0b/89fc0b4ccf54fb05e869d392b9c57ecd.jpg", "link": "https://replayoutv.comunidades.net/expedicao-rio-16" },
     { "t": "GALACTICA - ASTRONAVE DE COMBATE", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/27jl4H9PauenZlmVBbOO1pr1lGf.jpg", "link": "galactica-astronave-de-combate.html" },
-    {
-        "t": "Gemini Man",
-        "c": "https://i.pinimg.com/originals/25/b5/79/25b579cae257bb431481a9f69b2be32c.jpg",
-        "link": "https://replayoutv.comunidades.net/gemini-man"
-    },
+    { "t": "Gemini Man", "c": "https://i.pinimg.com/originals/25/b5/79/25b579cae257bb431481a9f69b2be32c.jpg", "link": "https://ok.ru/video/c30990996" },
     { "t": "Guerra e Paz 1966", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/2cuxbaWZ8Sq5B2Iv6tL01nKhPqg.jpg", "link": "https://drive.google.com/drive/folders/1TuUPYJ23_iL2-f68ZOzyw-xH76CWE-N-" },
     { "t": "GUERRA E PAZ 2007", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/8QTiqjGxq6SGXV8BDUofcSo7Owh.jpg", "link": "https://drive.google.com/drive/folders/1Duc_NKttWtM_IxwJYfNdfqDSQIGHtnrZ" },
     { "t": "Guerra e Paz  2016", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/vwnhS1lAnVXRmDmhMqecmtRLh6L.jpg", "link": "https://drive.google.com/drive/folders/1FNLoKbXSYVPq82I9dvfEyELNjpE7U1Dl" },
