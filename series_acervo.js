@@ -51,11 +51,6 @@ var series = [
         "link": "https://replayoutv.comunidades.net/mulher-maravilha"
     },
     {
-        "t": "Murder, She Bake - A Hannah Swensen Mysteries",
-        "c": "https://i.pinimg.com/originals/a1/75/98/a17598b1465cd61ab0971454c3d181e4.jpg",
-        "link": "https://replayoutv.comunidades.net/murder-she-baked-hannah-swensen-mysteries-s-tv"
-    },
-    {
         "t": "Nacional Kid",
         "c": "https://img.comunidades.net/rep/replayoutv/Nacional_Kid.jpg",
         "link": "https://replayoutv.comunidades.net/nacional-kid"
