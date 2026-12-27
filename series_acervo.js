@@ -33,12 +33,7 @@ var series = [
     { "t": "Kung Fu", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/vUqmS40PRyAe3COHh7wHpDFnspC.jpg", "link": "kung-fu.html" },
     { "t": "Legend of the Seeker", "c": "https://i.pinimg.com/736x/d5/88/61/d58861db98dc0dc0b423da3f1da9e330.jpg", "link": "legend-of-the-seeker.html" },
     { "t": "Little Dorrit 2008", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/sTHWNjit8JX7pBPOiFGjY5KoS0Z.jpg", "link": "https://drive.google.com/drive/folders/12bsJS9IPvtG3r83r0ix7LPNzmMGW5y8Z" },
-    {
-        "t": "Love Comes Softly",
-        "c": "https://www.themoviedb.org/t/p/w600_and_h900_bestv2/agSYE5U98pz8OLNI6C6d2NQvn6h.jpg",
-        "link": "https://replayoutv.comunidades.net/love-comes-softly"
-    },
-    { "t": "Melissa & Joey", "c": "https://i.pinimg.com/originals/32/4c/38/324c3891faea7da4c4b9cde4b59054f2.webp", "link": "https://ok.ru/video/7507727354551" },
+    { "t": "Melissa & Joey", "c": "https://i.pinimg.com/originals/32/4c/38/324c3891faea7da4c4b9cde4b59054f2.webp", "link": "https://ok.ru/video/7493547330231" },
     {
         "t": "Mentre ero via",
         "c": "https://i.pinimg.com/originals/70/d6/4a/70d64a1df6d95378f4de53afc44af6d9.png",
