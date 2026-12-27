@@ -16352,7 +16352,7 @@ filmes = [
     },
     {
         "t": "KATE & LEOPOLD",
-        "c": "https://image.tmdb.org/t/p/w300/fbWYmlGvQXmmZEr4bMeJFjWfFXZ.jpg",
+        "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/hIhWxuyHnIVutkrUvlEsoQAM3ks.jpg",
         "a": "2001",
         "link": "https://drive.google.com/file/d/1P0co_NCzZi0AnL5e8rXpC1B7MYaR6XM5/preview",
         "tags": "DUB",
