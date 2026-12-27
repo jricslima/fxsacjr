@@ -109,7 +109,7 @@ var series = [
     },
     { "t": "Spectreman 1971", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/pcKC8lTipF81PXwBwcBXLGs2lGc.jpg", "link": "https://drive.google.com/drive/folders/0B6o0Wt18YqzNblFIQ1MyVGh2NzA?resourcekey=0-UEguC0z0hFgroJ4YxeM2ww&usp=sharing" },
     { "t": "Taken", "c": "https://i.pinimg.com/originals/d0/04/dd/d004dda737b8bc83a337053eb2e2f89e.jpg", "link": "https://ok.ru/video/c80180663" },
-    { "t": "Terra de Gigantes", "c": "https://img.comunidades.net/rep/replayoutv/terra_de_gigantes1.jpg", "link": "http://replayoutv.comunidades.net/terra-de-gigantes-1-temporada-completa" },
+    { "t": "Terra de Gigantes", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/klignEimcWnbaPtvBV8SYBsUA7i.jpg", "link": "terra-de-gigantes.html" },
     { "t": "The Chosen", "c": "https://img.comunidades.net/rep/replayoutv/The_Chosen.jpg", "link": "https://replayoutv.comunidades.net/the-chosen-serie-tv" },
     {
         "t": "ULTRAMAN",
