@@ -44,11 +44,6 @@ var series = [
         "c": "https://i.pinimg.com/originals/80/2d/20/802d20706cde76fb9c61dcc87afac3cd.jpg",
         "link": "https://replayoutv.comunidades.net/misterio-de-anubis"
     },
-    {
-        "t": "Mistério na TV",
-        "c": "https://www.themoviedb.org/t/p/w600_and_h900_bestv2/gqJpC7MeKs4NAxVyNaHOaAiFjvb.jpg",
-        "link": "https://replayoutv.comunidades.net/misterio-na-tv"
-    },
     { "t": "MISTÉRIO NA VENDA DE GARAGEM - GARAGE SALE MYSTERY", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/39ooyE0SvBmw0LdWlpK5gbBo6sf.jpg", "link": "https://replayoutv.comunidades.net/misterio-na-venda-de-garagem-garage-sale-mystery" },
     {
         "t": "Mistérios de Amor",

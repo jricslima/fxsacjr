@@ -18729,7 +18729,7 @@ filmes = [
         "n": 0
     },
     {
-        "t": "MISTÉRIOS DE AMOR A ARTE DO ASSASSINATO (",
+        "t": "MISTÉRIOS DE AMOR A ARTE DO ASSASSINATO",
         "c": "https://image.tmdb.org/t/p/w300/64Etf6OvzJQ2cg1zgLo70VN5qmB.jpg",
         "a": "2021",
         "link": "https://drive.google.com/file/d/10CcvN6TdRNdfajxgzzZpRbVPxBNJF3KP/preview",
@@ -18737,7 +18737,7 @@ filmes = [
         "n": 0
     },
     {
-        "t": "MISTÉRIOS DE AMOR UM NOIVADO MORTAL (",
+        "t": "MISTÉRIOS DE AMOR UM NOIVADO MORTAL",
         "c": "https://image.tmdb.org/t/p/w300/tHbfs94ZbDf9yxMARbw9p28v58u.jpg",
         "a": "2019",
         "link": "https://drive.google.com/file/d/1SnfOfLeDNKMnT_hCsNX4mJzQIhU0R9p5/preview",
@@ -18745,7 +18745,7 @@ filmes = [
         "n": 0
     },
     {
-        "t": "MISTÉRIOS DE AMOR UM ROMANCE FATAL (",
+        "t": "MISTÉRIOS DE AMOR UM ROMANCE FATAL",
         "c": "https://image.tmdb.org/t/p/w300/yookEZUAKMQlGga9VHCOUASynyS.jpg",
         "a": "2020",
         "link": "https://drive.google.com/file/d/1X8PcEoFqt4SxzD_ultnZc-zrf2YMmaMq/preview",
