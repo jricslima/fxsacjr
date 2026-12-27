@@ -9,7 +9,7 @@ var series = [
     { "t": "Batlestar Galactica", "c": "https://i.pinimg.com/originals/3c/c7/0d/3cc70d85b6e36dbe5b15c25903b03115.jpg", "link": "https://drive.google.com/drive/folders/0B0E6dWRRFYg4cm5MQ2VaX2ZBRXc?resourcekey=0-UgBYjSAIW0oh5x_d9BeyKw" },
     { "t": "Casa de Davi", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/sOhUmdY6xoniIjGzFCD0Zf56u3s.jpg", "link": "https://ok.ru/video/c80846519" },
     { "t": "Catherine Cookson - Collection", "c": "https://i.pinimg.com/originals/8b/50/b9/8b50b976593db179472aad7e569487a8.jpg", "link": "https://drive.google.com/drive/folders/1GlxAL0hO6ICZu9Jg9IG-VOUia5_1v3V3" },
-    { "t": "Cold Case", "c": "https://img.comunidades.net/rep/replayoutv/cold_1.jpg", "link": "cold-case.html" },
+    { "t": "Cold Case - Arquivo Morto", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/7WPgmTXqotx7fhULhKqzPp6DX1k.jpg", "link": "cold-case.html" },
     { "t": "Elisa di Rivombrosa", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/mz9U083ClJ47yGJdABLK0JgBHRD.jpg", "link": "https://ok.ru/video/c17390673" },
     { "t": "EXPEDIÇÃO RIO DOC TV", "c": "https://i.pinimg.com/originals/89/fc/0b/89fc0b4ccf54fb05e869d392b9c57ecd.jpg", "link": "https://replayoutv.comunidades.net/expedicao-rio-16" },
     { "t": "GALACTICA - ASTRONAVE DE COMBATE", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/27jl4H9PauenZlmVBbOO1pr1lGf.jpg", "link": "galactica-astronave-de-combate.html" },
