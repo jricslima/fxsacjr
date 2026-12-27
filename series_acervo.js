@@ -61,7 +61,6 @@ var series = [
         "link": "https://mega.nz/folder/LdQExDjC#_n8lmzDgC6lolSRaj9brGA"
     },
     { "t": "ULTRASEVEN", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/1AZiI4FJlGmAcp5lvLMZk16xaU4.jpg", "link": "https://drive.google.com/drive/folders/0BynNnqICTkBANmlMd2FzLUFnNnc?resourcekey=0-Y2Vqu7wv9BO80oAwSTk6Kw" },
-    { "t": "UMA CINDERELA EM ROMA", "c": "https://m.media-amazon.com/images/M/MV5BNmJlMDA3MzQtZjFjNS00YTFhLTllMWMtMGUwN2I2NmU2ZDQ2XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg%22", "link": "uma-cinderela-em-roma.html" },
     { "t": "V - A Batalha Final", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/aOWkVxgLiJ0NG1ybIJeFchH6gmy.jpg", "link": "v-a-batalha-final.html" },
     { "t": "V - A Minissérie", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/mRr93xWBvalkX048gYxM9ElrCMi.jpg", "link": "v-a-minisserie.html" },
     { "t": "V - VISITANTES", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/u8NNr2hv6qitXOVF2PvJDzQEaFu.jpg", "link": "v-visitantes.html" },
