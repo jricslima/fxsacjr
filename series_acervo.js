@@ -7,11 +7,7 @@ var series = [
     { "t": "Agente 86", "c": "https://i.pinimg.com/originals/a4/0c/f7/a40cf7094b7ff50d3f351f890e2d804c.jpg", "link": "agente-86.html" },
     { "t": "ASH VS. EVIL DEAD", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/zsX1atjvymc4CKu72jE400QJGzL.jpg", "link": "" },
     { "t": "Batlestar Galactica", "c": "https://i.pinimg.com/originals/3c/c7/0d/3cc70d85b6e36dbe5b15c25903b03115.jpg", "link": "https://drive.google.com/drive/folders/0B0E6dWRRFYg4cm5MQ2VaX2ZBRXc?resourcekey=0-UgBYjSAIW0oh5x_d9BeyKw" },
-    {
-        "t": "Batman",
-        "c": "https://i.pinimg.com/originals/c9/ba/9a/c9ba9a9a2be60bc6e5bc465ea9a4197f.jpg",
-        "link": "https://replayoutv.comunidades.net/batman"
-    },
+    { "t": "Batman", "c": "https://i.pinimg.com/originals/c9/ba/9a/c9ba9a9a2be60bc6e5bc465ea9a4197f.jpg", "link": "https://www.redecanais.am/batman-e-robin-lista-de-episodios_cae1cc93a.html" },
     { "t": "Casa de Davi", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/sOhUmdY6xoniIjGzFCD0Zf56u3s.jpg", "link": "https://ok.ru/video/c80846519" },
     { "t": "Catherine Cookson - Collection", "c": "https://i.pinimg.com/originals/8b/50/b9/8b50b976593db179472aad7e569487a8.jpg", "link": "https://drive.google.com/drive/folders/1GlxAL0hO6ICZu9Jg9IG-VOUia5_1v3V3" },
     { "t": "Cold Case", "c": "https://img.comunidades.net/rep/replayoutv/cold_1.jpg", "link": "cold-case.html" },
