@@ -22356,7 +22356,7 @@ filmes = [
         "n": 0
     },
     {
-        "t": "O MISTÉRIO DA FLORICULTURA (",
+        "t": "O MISTÉRIO DA FLORICULTURA",
         "c": "https://image.tmdb.org/t/p/w300/ptQWpm4QaCgEWCRa8QeLd06BDi2.jpg",
         "a": "2016",
         "link": "https://drive.google.com/file/d/1qJcnhRB59xVeYAiPoGZH3JZAlxh3loIc/preview",
@@ -22364,7 +22364,7 @@ filmes = [
         "n": 0
     },
     {
-        "t": "O MISTÉRIO DA FLORICULTURA O CRIME DAS ROSAS NEGRAS (",
+        "t": "O MISTÉRIO DA FLORICULTURA O CRIME DAS ROSAS NEGRAS",
         "c": "https://image.tmdb.org/t/p/w300/8IrihtcZVaUvc6LzVE6IGT4pW09.jpg",
         "a": "2016",
         "link": "https://drive.google.com/file/d/1yoRN_Nx1QqSM4IQnL2A-4qHKrKqL4Yks/preview",
@@ -22372,7 +22372,7 @@ filmes = [
         "n": 0
     },
     {
-        "t": "O MISTÉRIO DA FLORICULTURA SEGREDO EM FAMÍLIA (",
+        "t": "O MISTÉRIO DA FLORICULTURA SEGREDO EM FAMÍLIA",
         "c": "https://image.tmdb.org/t/p/w300/yi84ZvSedvN063e3RfNFsbKojSA.jpg",
         "a": "2016",
         "link": "https://drive.google.com/file/d/16gQ7UhQfaJ75HY1fikl1o1p_16KROO6q/preview",
