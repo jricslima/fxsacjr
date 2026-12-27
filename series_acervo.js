@@ -46,11 +46,6 @@ var series = [
     },
     { "t": "MISTÉRIO NA VENDA DE GARAGEM - GARAGE SALE MYSTERY", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/39ooyE0SvBmw0LdWlpK5gbBo6sf.jpg", "link": "https://replayoutv.comunidades.net/misterio-na-venda-de-garagem-garage-sale-mystery" },
     {
-        "t": "Mistérios de Amor",
-        "c": "https://www.themoviedb.org/t/p/w600_and_h900_bestv2/zow9U9uwmd1SbCb54e2HdYhtbit.jpg",
-        "link": "https://replayoutv.comunidades.net/misterios-de-amor-serie-tv"
-    },
-    {
         "t": "Mulher Maravilha",
         "c": "https://i.pinimg.com/originals/d0/dd/a7/d0dda74cdf6018363f1296f8489c1b47.jpg",
         "link": "https://replayoutv.comunidades.net/mulher-maravilha"
