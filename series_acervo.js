@@ -86,16 +86,6 @@ var series = [
         "link": "https://replayoutv.comunidades.net/o-homem-de-seis-milhoes-de-dolares"
     },
     {
-        "t": "O Mistério das Palavras Cruzadas",
-        "c": "https://www.themoviedb.org/t/p/w600_and_h900_bestv2/mXi8ccsjgpEGnGthPJWd1KFLFmo.jpg",
-        "link": "https://replayoutv.comunidades.net/misterio-das-palavras-cruzadas-serie-tv"
-    },
-    {
-        "t": "O Mistério de Hailey Dean",
-        "c": "https://www.themoviedb.org/t/p/w600_and_h900_bestv2/42A2PdGgxcwbHtooiGlkfQMJfDB.jpg",
-        "link": "https://replayoutv.comunidades.net/o-misterio-de-hailey-dean"
-    },
-    {
         "t": "O Mundo é dos Jovens",
         "c": "https://i.pinimg.com/originals/84/4b/9f/844b9f73692524c71994665b795bbb4c.jpg",
         "link": "https://replayoutv.comunidades.net/o-mundo-e-dos-jovens"
