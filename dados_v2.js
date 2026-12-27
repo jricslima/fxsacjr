@@ -15291,6 +15291,14 @@ filmes = [
         "n": 0
     },
     {
+        "t": "HTTPS://M.MEDIA-AMAZON.COM/IMAGES/M/MV5BNMJLMDA3MZQTZJFJNS00YTFHLTLLMWMTMGUWN2I2NMU2ZDQ2XKEYXKFQCGC@._V1_FMJPG_UX1000_.JPG%22",
+        "c": "https://www.themoviedb.org/t/p/w300/ra9BmF5ZYVBuGqK6fMFexiexShg.jpg",
+        "a": "2011",
+        "link": "https://drive.google.com/file/d/1AeEBme4Kl7byqMYhrT-iyh4TMlrokriq/preview",
+        "tags": "DUB",
+        "n": 0
+    },
+    {
         "t": "HULK",
         "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/q5DpZHIhNJ93Wa4PqM9DwruGcgi.jpg",
         "a": "2003",
@@ -32465,14 +32473,6 @@ filmes = [
         "c": "https://image.tmdb.org/t/p/w300/iEjyrdqkeNJbUz0BPAc6J9cMkW1.jpg",
         "a": "2008",
         "link": "https://drive.google.com/file/d/0Bz2QRX--_UJ8MTdDSTZIbmZBV1E/preview",
-        "tags": "DUB",
-        "n": 0
-    },
-    {
-        "t": "UMA CINDERELA EM ROMA 1/2",
-        "c": "https://www.themoviedb.org/t/p/w300/ra9BmF5ZYVBuGqK6fMFexiexShg.jpg",
-        "a": "2011",
-        "link": "https://drive.google.com/file/d/1AeEBme4Kl7byqMYhrT-iyh4TMlrokriq/preview",
         "tags": "DUB",
         "n": 0
     },
