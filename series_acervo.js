@@ -7,7 +7,6 @@ var series = [
     { "t": "Agente 86", "c": "https://i.pinimg.com/originals/a4/0c/f7/a40cf7094b7ff50d3f351f890e2d804c.jpg", "link": "agente-86.html" },
     { "t": "ASH VS. EVIL DEAD", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/zsX1atjvymc4CKu72jE400QJGzL.jpg", "link": "" },
     { "t": "Batlestar Galactica", "c": "https://i.pinimg.com/originals/3c/c7/0d/3cc70d85b6e36dbe5b15c25903b03115.jpg", "link": "https://drive.google.com/drive/folders/0B0E6dWRRFYg4cm5MQ2VaX2ZBRXc?resourcekey=0-UgBYjSAIW0oh5x_d9BeyKw" },
-    { "t": "Batman", "c": "https://i.pinimg.com/originals/c9/ba/9a/c9ba9a9a2be60bc6e5bc465ea9a4197f.jpg", "link": "https://www.redecanais.am/batman-e-robin-lista-de-episodios_cae1cc93a.html" },
     { "t": "Casa de Davi", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/sOhUmdY6xoniIjGzFCD0Zf56u3s.jpg", "link": "https://ok.ru/video/c80846519" },
     { "t": "Catherine Cookson - Collection", "c": "https://i.pinimg.com/originals/8b/50/b9/8b50b976593db179472aad7e569487a8.jpg", "link": "https://drive.google.com/drive/folders/1GlxAL0hO6ICZu9Jg9IG-VOUia5_1v3V3" },
     { "t": "Cold Case", "c": "https://img.comunidades.net/rep/replayoutv/cold_1.jpg", "link": "cold-case.html" },
@@ -19,11 +18,6 @@ var series = [
     { "t": "GUERRA E PAZ 2007", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/8QTiqjGxq6SGXV8BDUofcSo7Owh.jpg", "link": "https://drive.google.com/drive/folders/1Duc_NKttWtM_IxwJYfNdfqDSQIGHtnrZ" },
     { "t": "Guerra e Paz  2016", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/vwnhS1lAnVXRmDmhMqecmtRLh6L.jpg", "link": "https://drive.google.com/drive/folders/1FNLoKbXSYVPq82I9dvfEyELNjpE7U1Dl" },
     { "t": "Holocausto 1978", "c": "https://i.pinimg.com/736x/a8/56/32/a85632c7b348984af4aa08fb85b215cc.jpg", "link": "https://ok.ru/video/c80178871" },
-    {
-        "t": "Houdini",
-        "c": "https://i.pinimg.com/originals/8d/42/80/8d4280076133f47452257f775f059e1b.jpg",
-        "link": "https://replayoutv.comunidades.net/houdini"
-    },
     { "t": "Jane a Virgem", "c": "https://www.themoviedb.org/t/p/w600_and_h900_bestv2/yuj4vOP87RxcJ8ApIwOJ0Q4tx75.jpg", "link": "https://www.redecanais.am/jane-a-virgem-lista-de-episodios_7a41aef7e.html" },
     { "t": "JASPION", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/5mdeUBc5hQX8NrTCerfAUim7XY0.jpg", "link": "https://mega.nz/folder/uBBV2SSR#2aMR0hTu7JrheKl1aa9Lhw" },
     { "t": "Jeannie é Um Gênio", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/fWYdZVUi11Qwe7wKDNjhJPWvDPS.jpg", "link": "jeannie-e-um-genio.html" },
@@ -34,34 +28,8 @@ var series = [
     { "t": "Legend of the Seeker", "c": "https://i.pinimg.com/736x/d5/88/61/d58861db98dc0dc0b423da3f1da9e330.jpg", "link": "legend-of-the-seeker.html" },
     { "t": "Little Dorrit 2008", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/sTHWNjit8JX7pBPOiFGjY5KoS0Z.jpg", "link": "https://drive.google.com/drive/folders/12bsJS9IPvtG3r83r0ix7LPNzmMGW5y8Z" },
     { "t": "Melissa & Joey", "c": "https://i.pinimg.com/originals/32/4c/38/324c3891faea7da4c4b9cde4b59054f2.webp", "link": "https://ok.ru/video/c81233335" },
-    {
-        "t": "Mentre ero via",
-        "c": "https://i.pinimg.com/originals/70/d6/4a/70d64a1df6d95378f4de53afc44af6d9.png",
-        "link": "https://replayoutv.comunidades.net/mentre-ero-via"
-    },
-    {
-        "t": "Mistério de Anúbis",
-        "c": "https://i.pinimg.com/originals/80/2d/20/802d20706cde76fb9c61dcc87afac3cd.jpg",
-        "link": "https://replayoutv.comunidades.net/misterio-de-anubis"
-    },
     { "t": "MISTÉRIO NA VENDA DE GARAGEM - GARAGE SALE MYSTERY", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/39ooyE0SvBmw0LdWlpK5gbBo6sf.jpg", "link": "https://replayoutv.comunidades.net/misterio-na-venda-de-garagem-garage-sale-mystery" },
-    {
-        "t": "Mulher Maravilha",
-        "c": "https://i.pinimg.com/originals/d0/dd/a7/d0dda74cdf6018363f1296f8489c1b47.jpg",
-        "link": "https://replayoutv.comunidades.net/mulher-maravilha"
-    },
     { "t": "Nacional Kid", "c": "https://i.pinimg.com/736x/4d/5c/11/4d5c11224a06a348b6d55952f0d0a669.jpg", "link": "https://drive.google.com/drive/folders/0B92HM7k37WcfaWpjOWRUV3BhbnM?resourcekey=0-dsQ1A01LEmLEiUk0W_Kg5A&usp=sharing" },
-    { "t": "O DIÁRIO DE CARRIE 2013", "c": "https://image.tmdb.org/t/p/w600_and_h900_face/zsGa6WCmR7ASCWqszVGGz9Wzzrm.jpg", "link": "https://replayoutv.comunidades.net/o-diario-de-carrie" },
-    {
-        "t": "O Homem de Seis Milhões de Dólares",
-        "c": "https://i.pinimg.com/originals/14/85/3a/14853a820573344d414075ed0a5c1de9.jpg",
-        "link": "https://replayoutv.comunidades.net/o-homem-de-seis-milhoes-de-dolares"
-    },
-    {
-        "t": "O Mundo é dos Jovens",
-        "c": "https://i.pinimg.com/originals/84/4b/9f/844b9f73692524c71994665b795bbb4c.jpg",
-        "link": "https://replayoutv.comunidades.net/o-mundo-e-dos-jovens"
-    },
     { "t": "O Túnel do Tempo", "c": "https://i.pinimg.com/736x/6c/50/66/6c50667df317c1244c06ec60e988495e.jpg", "link": "o-tunel-do-tempo.html" },
     {
         "t": "ORGULHO E PRECONCEITO 1980",
@@ -73,6 +41,7 @@ var series = [
         "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/kKsM8jzi2q43uQCARVAosTAYSNM.jpg",
         "link": "https://drive.google.com/drive/folders/17Hg89vCUTGqpsrCa81B7JOJdvOJ2wfCE"
     },
+    { "t": "Os Diários de Carrie - The Carrie Diaries", "c": "https://image.tmdb.org/t/p/w600_and_h900_face/zsGa6WCmR7ASCWqszVGGz9Wzzrm.jpg", "link": "o-diario-de-carrie.html" },
     { "t": "Os Intocáveis 1959", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/80IDXgaHmcxj6CKRImkpHjnIMcd.jpg", "link": "https://ok.ru/video/c2053563" },
     { "t": "Os Pássaros Feridos 1983", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/kEMqoRE8tPw6Lyv1bsCeun3839z.jpg", "link": "https://drive.google.com/drive/folders/1jMedTibRYbk5V1KdpmDsbPc5EiEsh0Rm" },
     { "t": "Perdidos no Espaço", "c": "https://i.pinimg.com/736x/cb/8f/97/cb8f977d70a095e76a84f545fa739e31.jpg", "link": "perdidos-no-espaco.html" },
@@ -86,7 +55,6 @@ var series = [
     { "t": "Spectreman 1971", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/pcKC8lTipF81PXwBwcBXLGs2lGc.jpg", "link": "https://drive.google.com/drive/folders/0B6o0Wt18YqzNblFIQ1MyVGh2NzA?resourcekey=0-UEguC0z0hFgroJ4YxeM2ww&usp=sharing" },
     { "t": "Taken", "c": "https://i.pinimg.com/originals/d0/04/dd/d004dda737b8bc83a337053eb2e2f89e.jpg", "link": "https://ok.ru/video/c80180663" },
     { "t": "Terra de Gigantes", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/klignEimcWnbaPtvBV8SYBsUA7i.jpg", "link": "terra-de-gigantes.html" },
-    { "t": "The Chosen", "c": "https://img.comunidades.net/rep/replayoutv/The_Chosen.jpg", "link": "https://replayoutv.comunidades.net/the-chosen-serie-tv" },
     {
         "t": "ULTRAMAN",
         "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/7BanECmWCduOuJ5LzCjY93IdyPU.jpg",
@@ -97,7 +65,5 @@ var series = [
     { "t": "V - A Batalha Final", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/aOWkVxgLiJ0NG1ybIJeFchH6gmy.jpg", "link": "v-a-batalha-final.html" },
     { "t": "V - A Minissérie", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/mRr93xWBvalkX048gYxM9ElrCMi.jpg", "link": "v-a-minisserie.html" },
     { "t": "V - VISITANTES", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/u8NNr2hv6qitXOVF2PvJDzQEaFu.jpg", "link": "v-visitantes.html" },
-    { "t": "VIAGEM AO FUNDO DO MAR", "c": "https://i.pinimg.com/originals/5e/fd/7f/5efd7f46c6a6a11ffdae9a358fcf9158.jpg", "link": "https://replayoutv.comunidades.net/viagem-ao-fundo-do-mar-1-temporada" },
-    { "t": "YELLOWJACKETS", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/xRnGrn7Z7SC0KIBodocoU1QgDZF.jpg", "link": "https://drive.google.com/drive/folders/1saNEd0TM0AC4wQEIeKsfL5hh0XLM5r6E" },
-    { "t": "ZORRO", "c": "https://i.pinimg.com/originals/ec/d1/06/ecd10650e566231c561d20466270d6bc.png", "link": "https://replayoutv.comunidades.net/zorro-1-temporada" }
+    { "t": "YELLOWJACKETS", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/xRnGrn7Z7SC0KIBodocoU1QgDZF.jpg", "link": "https://drive.google.com/drive/folders/1saNEd0TM0AC4wQEIeKsfL5hh0XLM5r6E" }
 ];
