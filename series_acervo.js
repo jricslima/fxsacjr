@@ -27,7 +27,6 @@ var series = [
     { "t": "Legend of the Seeker", "c": "https://i.pinimg.com/736x/d5/88/61/d58861db98dc0dc0b423da3f1da9e330.jpg", "link": "legend-of-the-seeker.html" },
     { "t": "Little Dorrit 2008", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/sTHWNjit8JX7pBPOiFGjY5KoS0Z.jpg", "link": "https://drive.google.com/drive/folders/12bsJS9IPvtG3r83r0ix7LPNzmMGW5y8Z" },
     { "t": "Melissa & Joey", "c": "https://i.pinimg.com/originals/32/4c/38/324c3891faea7da4c4b9cde4b59054f2.webp", "link": "https://ok.ru/video/c81233335" },
-    { "t": "MISTÉRIO NA VENDA DE GARAGEM - GARAGE SALE MYSTERY", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/39ooyE0SvBmw0LdWlpK5gbBo6sf.jpg", "link": "https://replayoutv.comunidades.net/misterio-na-venda-de-garagem-garage-sale-mystery" },
     { "t": "Nacional Kid", "c": "https://i.pinimg.com/736x/4d/5c/11/4d5c11224a06a348b6d55952f0d0a669.jpg", "link": "https://drive.google.com/drive/folders/0B92HM7k37WcfaWpjOWRUV3BhbnM?resourcekey=0-dsQ1A01LEmLEiUk0W_Kg5A&usp=sharing" },
     { "t": "O Túnel do Tempo", "c": "https://i.pinimg.com/736x/6c/50/66/6c50667df317c1244c06ec60e988495e.jpg", "link": "o-tunel-do-tempo.html" },
     {
