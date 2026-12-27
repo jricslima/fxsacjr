@@ -86,11 +86,6 @@ var series = [
         "link": "https://replayoutv.comunidades.net/o-homem-de-seis-milhoes-de-dolares"
     },
     {
-        "t": "O Mistério da Floricultura",
-        "c": "https://www.themoviedb.org/t/p/w600_and_h900_bestv2/3hwNqgnMPr1dE8SysI8WGx8oEqP.jpg",
-        "link": "https://replayoutv.comunidades.net/o-misterio-da-floricultura"
-    },
-    {
         "t": "O Mistério das Palavras Cruzadas",
         "c": "https://www.themoviedb.org/t/p/w600_and_h900_bestv2/mXi8ccsjgpEGnGthPJWd1KFLFmo.jpg",
         "link": "https://replayoutv.comunidades.net/misterio-das-palavras-cruzadas-serie-tv"
