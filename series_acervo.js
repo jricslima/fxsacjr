@@ -102,11 +102,6 @@ var series = [
         "link": "https://drive.google.com/drive/folders/17Hg89vCUTGqpsrCa81B7JOJdvOJ2wfCE"
     },
     { "t": "Os Intocáveis 1959", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/80IDXgaHmcxj6CKRImkpHjnIMcd.jpg", "link": "https://ok.ru/video/c2053563" },
-    {
-        "t": "Os Mistérios de Aurora Teagarden",
-        "c": "https://i.pinimg.com/originals/24/8b/54/248b545481fb17337d9baf4c405e091e.jpg",
-        "link": "https://replayoutv.comunidades.net/os-misterios-de-aurora-teagarden"
-    },
     { "t": "Os Pássaros Feridos 1983", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/kEMqoRE8tPw6Lyv1bsCeun3839z.jpg", "link": "https://drive.google.com/drive/folders/1jMedTibRYbk5V1KdpmDsbPc5EiEsh0Rm" },
     { "t": "Perdidos no Espaço", "c": "https://i.pinimg.com/736x/cb/8f/97/cb8f977d70a095e76a84f545fa739e31.jpg", "link": "perdidos-no-espaco.html" },
     { "t": "Project U.F.O.", "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/4tcxzCvi2deIoLFi2MVC8EtqIuM.jpg", "link": "https://drive.google.com/drive/folders/0Bz_CKohF6MLfNXFsMGIxWXNQZ2M?resourcekey=0-tEhk4X0qk_aOxZz0LnFWLA" },
