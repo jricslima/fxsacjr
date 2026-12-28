@@ -8507,6 +8507,15 @@ filmes = [
         "n": 0
     },
     {
+        "t": "CAPITÃO AMÉRICA GUERRA CIVIL",
+        "c": "https://image.tmdb.org/t/p/w300/dsvUR5aEVSkB1Sro7nT6Khqik71.jpg",
+        "a": "2016",
+        "link": "https://drive.google.com/file/d/1ocgGzDXXdGx62BYckn5Y9Wq9qKUZiMo1/preview",
+        "link2": "https://u.pcloud.link/publink/show?code=XZSIWeJZAvY9h2qLjSVXrx8DTpe1ybj5kcJC7tFvJepSjrWO2iJQ",
+        "tags": "DUB",
+        "n": 0
+    },
+    {
         "t": "CAPITAO AMERICA O PRIMEIRO VINGADOR",
         "c": "https://image.tmdb.org/t/p/w300/19wxfSXHhuJBRbbfUweCsfXFhpv.jpg",
         "a": "2011",
