@@ -443,11 +443,11 @@ function filtrarPorLetra(letra) {
 }
 
 function buscar() {
-    const termo = document.getElementById("inputBusca").value
-    .normalize("NFD")
-    .replace(/[\u0300-\u036f]/g, "")
-    .toLowerCase()
-    .trim();
+    const rawTermo = document.getElementById("inputBusca").value.trim();
+    const termo = rawTermo
+        .normalize("NFD")
+        .replace(/[\u0300-\u036f]/g, "")
+        .toLowerCase();
 
     if ((termo === 'dub' || termo === 'leg' || termo === 'dual' || termo === 'dublado' || termo === 'legendado') && !localStorage.getItem('dicaAudioVista')) {
         const toast = document.getElementById('toast-dica');
@@ -465,20 +465,41 @@ function buscar() {
         return;
     }
 
-    const palavras = termo.split(' ').filter(p => p.length > 0);
+    const escaparRegex = (str) => str.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    const casarPalavraExata = (texto, palavra) => {
+        const rx = new RegExp(`(^|[^\\p{L}\\p{N}])${escaparRegex(palavra)}(?=$|[^\\p{L}\\p{N}])`, 'u');
+        return rx.test(texto);
+    };
+
+    const matchAspas = termo.match(/^["'](.+)["']$/);
+    const fraseExata = matchAspas ? matchAspas[1].trim() : null;
+
+    const stopwords = new Set(['a', 'o', 'e', 'da', 'do', 'das', 'dos', 'de', 'em', 'no', 'na', 'nos', 'nas', 'um', 'uma']);
+    const tokensBrutos = (fraseExata ? fraseExata : termo).split(/\s+/).filter(Boolean);
+    const palavrasFiltradas = tokensBrutos.filter(p => {
+        if (/^\d{2,4}s$/.test(p)) return true;
+        if (['dub', 'dublado', 'leg', 'legendado', 'dual'].includes(p)) return true;
+        return !stopwords.has(p);
+    });
+    const palavras = palavrasFiltradas.length > 0 ? palavrasFiltradas : tokensBrutos;
 
     listaAtual = fonteDados.filter(f => {
         if (!f.t) return false;
-        
+
         const tituloLimpo = f.t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
         const tagLimpa = (f.tags || f.g || '').toString().normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
         const ano = parseInt(f.a || f.ano || 0);
+
+        if (fraseExata) {
+            const rxFrase = new RegExp(`(^|[^\\p{L}\\p{N}])${escaparRegex(fraseExata).replace(/\s+/g, '\\s+')}(?=$|[^\\p{L}\\p{N}])`, 'u');
+            return rxFrase.test(tituloLimpo);
+        }
 
         return palavras.every(palavra => {
             if (/^\d{2,4}s$/.test(palavra)) {
                 const decada = parseInt(palavra.replace('s', ''));
                 let inicioDecada;
-                
+
                 if (decada < 30) {
                     inicioDecada = 2000 + decada;
                 } else if (decada < 100) {
@@ -486,23 +507,23 @@ function buscar() {
                 } else {
                     inicioDecada = decada;
                 }
-                
+
                 return ano >= inicioDecada && ano < inicioDecada + 10;
             }
-            
+
             if (palavra === 'dub' || palavra === 'dublado') {
                 return tagLimpa.indexOf('dub') !== -1;
             }
-            
+
             if (palavra === 'leg' || palavra === 'legendado') {
                 return tagLimpa.indexOf('leg') !== -1;
             }
-            
+
             if (palavra === 'dual') {
                 return tagLimpa.indexOf('dual') !== -1;
             }
-            
-            return tituloLimpo.indexOf(palavra) !== -1;
+
+            return casarPalavraExata(tituloLimpo, palavra);
         });
     });
 
@@ -612,3 +633,4 @@ document.addEventListener('DOMContentLoaded', function() {
 </script>
 </body>
 </html>
+```[cite: 9]

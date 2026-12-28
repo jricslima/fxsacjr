@@ -5539,14 +5539,6 @@ filmes = [
         "n": 0
     },
     {
-        "t": "AMOR . COM",
-        "c": "https://image.tmdb.org/t/p/w300/hXNn25hE2SH2kHMPVOLjqDISSxf.jpg",
-        "a": "2026",
-        "link": "https://drive.google.com/file/d/1Y6zGtY1TzOgsz0hDolhkgGwXRa7BeCbx/preview",
-        "tags": "DUB",
-        "n": 0
-    },
-    {
         "t": "AMOR À DISTÂNCIA",
         "c": "https://image.tmdb.org/t/p/w300/akg5i15Z0Q2Oxera5nKk9oycyIj.jpg",
         "a": "2010",
