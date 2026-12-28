@@ -7236,7 +7236,7 @@ filmes = [
         "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/wXGmfJkU83daBsqp9R8LeWguIZd.jpg",
         "a": "1956",
         "link": "https://drive.google.com/file/d/1f-g2reht4moVUtFSZivOLPEJH668sCd_/preview",
-        "tags": "DUB COM LEG",
+        "tags": "DUB",
         "n": 0
     },
     {
