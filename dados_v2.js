@@ -5523,7 +5523,7 @@ filmes = [
         "n": 0
     },
     {
-        "t": "AMOR & GELATO MKV",
+        "t": "AMOR & GELATO",
         "c": "https://www.themoviedb.org/t/p/w300/2qXCNa3w1rOZ4w7VXivVxXK4s0l.jpg",
         "a": "2022",
         "link": "https://drive.google.com/file/d/1qymbPAIoKok6zM5pYtorXI-8s8XUJDln/preview",
