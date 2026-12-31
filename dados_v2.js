@@ -1308,14 +1308,6 @@ filmes = [
         "n": 0
     },
     {
-        "t": "A CHRISTMAS DETOUR UM NATAL INESPERADO",
-        "c": "https://image.tmdb.org/t/p/w300/ogBVg6Bowu3Y5zagUX4z8x2q4OL.jpg",
-        "a": "2015",
-        "link": "https://drive.google.com/file/d/1NBsFyNg_MholAxL2zPQWqgBlnCvurRVJ/preview",
-        "tags": "LEG",
-        "n": 1
-    },
-    {
         "t": "A CHRISTMAS DUET",
         "c": "https://image.tmdb.org/t/p/w300/b3zMgAU9hppKmInnQgsmWUqaNqt.jpg",
         "a": "2019",
@@ -31921,6 +31913,14 @@ filmes = [
         "a": "2017",
         "link": "https://drive.google.com/file/d/1KePULFGq0JG0yjYp6hGSJwB6maw-Mxen/preview",
         "tags": "DUB",
+        "n": 1
+    },
+    {
+        "t": "UM NATAL INESPERADO - A CHRISTMAS DETOUR",
+        "c": "https://image.tmdb.org/t/p/w300/ogBVg6Bowu3Y5zagUX4z8x2q4OL.jpg",
+        "a": "2015",
+        "link": "https://drive.google.com/file/d/1NBsFyNg_MholAxL2zPQWqgBlnCvurRVJ/preview",
+        "tags": "LEG",
         "n": 1
     },
     {
