@@ -23337,7 +23337,7 @@ filmes = [
         "n": 0
     },
     {
-        "t": "O SEGREDO (",
+        "t": "O SEGREDO",
         "c": "https://image.tmdb.org/t/p/w300/qZ7fvWbPABjdU8JciIS9f9jCRCb.jpg",
         "a": "2005",
         "link": "https://drive.google.com/file/d/166vWsVa6yW0irDA8mrnxO9llFlUy5Q97/preview",
