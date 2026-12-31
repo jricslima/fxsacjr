@@ -23338,8 +23338,8 @@ filmes = [
     },
     {
         "t": "O SEGREDO",
-        "c": "https://image.tmdb.org/t/p/w300/qZ7fvWbPABjdU8JciIS9f9jCRCb.jpg",
-        "a": "2005",
+        "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/f4WcH6blOIDyZ7EibuhdgWlit3J.jpg",
+        "a": "2011",
         "link": "https://drive.google.com/file/d/166vWsVa6yW0irDA8mrnxO9llFlUy5Q97/preview",
         "tags": "DUB",
         "n": 0
