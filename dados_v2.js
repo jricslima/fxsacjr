@@ -19478,7 +19478,7 @@ filmes = [
     },
     {
         "t": "NAMORADA DE ALUGUEL",
-        "c": "https://image.tmdb.org/t/p/w300/xddXbXtvAZ4Tk4J1P24x2Tj53Ct.jpg",
+        "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/cvC59NDRUAQrCdHnUASFSjePCDF.jpg",
         "a": "1987",
         "link": "https://drive.google.com/file/d/1OT0GVZUCDELmcDLjUrX1zsugSm1xEmC3/preview",
         "link2": "",
