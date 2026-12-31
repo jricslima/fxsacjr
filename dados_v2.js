@@ -17202,7 +17202,7 @@ filmes = [
         "n": 0
     },
     {
-        "t": "LOVE COMES SOFTLY PROMESSA DE AMO (2/12)",
+        "t": "LOVE COMES SOFTLY PROMESSA DE AMOR (2/12)",
         "c": "https://www.themoviedb.org/t/p/w300/dDkeH0miAJCs8RjTk8JG9RYo5hp.jpg",
         "a": "2004",
         "link": "https://drive.google.com/file/d/1DzmXNyxYW30-LJzsGS9HlyE0PWITfya8/preview",
