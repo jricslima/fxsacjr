@@ -109,7 +109,7 @@
 <div id="chegada-final" style="text-align: center; padding: 50px; clear: both;">--- FIM DA OPÇÃO PESQUISADA ---</div>
 
 <script src="dados_v2.js?v=202611082047"></script>
-<script src="series_acervo.js?v=202612282000"></script>
+<script src="series_acervo.js?v=202612302146"></script>
 
 <script>
 let fonteDados = [];
@@ -170,10 +170,24 @@ function obterTotalExibido() {
         );
         return seriesUnicas.size;
     }
-    const filmesUnicos = new Set(
+    const chaves = [...new Set(
         listaAtual.map(item => obterChaveUnicaFilmeJS(item)).filter(Boolean)
-    );
-    return filmesUnicos.size;
+    )];
+    const pares = chaves.map(k => {
+        const i = k.lastIndexOf('__');
+        return i > -1 ? { titulo: k.slice(0, i), ano: k.slice(i + 2) } : { titulo: k, ano: '' };
+    }).sort((a, b) => a.titulo.length - b.titulo.length);
+    const mantidos = [];
+    pares.forEach(p => {
+        const contido = mantidos.some(m =>
+            m.ano === p.ano &&
+            m.titulo.includes(' ') &&
+            p.titulo.startsWith(m.titulo + ' ') &&
+            !/^\d/.test(p.titulo.slice(m.titulo.length + 1))
+        );
+        if (!contido) mantidos.push(p);
+    });
+    return mantidos.length;
 }
 
 function renderizar(itens, anexar = false) {
