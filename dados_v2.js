@@ -27651,7 +27651,7 @@ filmes = [
         "t": "SECRETÁRIA",
         "c": "https://image.tmdb.org/t/p/w300/w7nyLw8qvgsda94Mn1YTXy4Gq2n.jpg",
         "a": "2002",
-        "link": "https://ok.ru/video/333402671799",
+        "link": "https://drive.google.com/file/d/1xyeln1zUHvN-iFu7oBIih9AGv4bA5YOy/preview",
         "tags": "DUB",
         "n": 0
     },
