@@ -15342,15 +15342,6 @@ filmes = [
         "n": 0
     },
     {
-        "t": "IGNED, SEALED, DELIVERED HOME AGAIN (9)",
-        "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/2Z5vO7xJ43qK8bBzdxV7fQvpfbI.jpg",
-        "a": "2017",
-        "link": "https://drive.google.com/file/d/1mbPeykpH7SOHc5KqhXwaAk3W_TIdPjKu/preview",
-        "link2": "",
-        "tags": "LEG",
-        "n": 0
-    },
-    {
         "t": "IL MARE AKA SIWORAE",
         "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/dnFnGiVMDYNcV5sF9cjl1XeZFWc.jpg",
         "a": "2000",
@@ -28081,7 +28072,7 @@ filmes = [
         "t": "SIGNED, SEALED, DELIVERED HOME AGAIN (9)",
         "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/2Z5vO7xJ43qK8bBzdxV7fQvpfbI.jpg",
         "a": "2017",
-        "link": "https://drive.google.com/file/d/1mbPeykPH7S0Hc5KqhXwaAk3W_TIdPjKu/preview",
+        "link": "https://drive.google.com/file/d/1mbPeykpH7SOHc5KqhXwaAk3W_TIdPjKu/preview",
         "link2": "",
         "tags": "LEG",
         "n": 0
@@ -29284,15 +29275,6 @@ filmes = [
         "a": "2018",
         "link": "https://drive.google.com/file/d/1gS4tCjk49ba_-QCGz_2oYIC93JjTH2rn/preview",
         "tags": "DUB",
-        "n": 0
-    },
-    {
-        "t": "TESTEMUNHA DO SILENCIO",
-        "c": "https://image.tmdb.org/t/p/w300/5F6sC0mqgiaoN6fwVaNLIqRQAMJ.jpg",
-        "a": "1994",
-        "link": "https://drive.google.com/file/d/137nRvNVfnPg_32mZQmUHsoJYC97UJ_EX/preview",
-        "link2": "",
-        "tags": "DUAL",
         "n": 0
     },
     {
