@@ -23337,7 +23337,7 @@ filmes = [
         "n": 0
     },
     {
-        "t": "O SEGREDO",
+        "t": "O SEGREDO - THE SHUNNING",
         "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/f4WcH6blOIDyZ7EibuhdgWlit3J.jpg",
         "a": "2011",
         "link": "https://drive.google.com/file/d/166vWsVa6yW0irDA8mrnxO9llFlUy5Q97/preview",
