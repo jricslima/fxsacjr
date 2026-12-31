@@ -9440,7 +9440,7 @@ filmes = [
     },
     {
         "t": "CIDADE DAS SOMBRAS",
-        "c": "https://image.tmdb.org/t/p/w300/m2KJScX50mOsFi5ejdTyOMH5D8A.jpg",
+        "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/fkvNqmcLprjezawZo53BneID22J.jpg",
         "a": "1998",
         "link": "https://drive.google.com/file/d/1e6p0PO4wNws_a2tPr0u2MbUWOl8bJ-_J/preview",
         "link2": "",
