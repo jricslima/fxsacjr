@@ -14762,7 +14762,7 @@ filmes = [
         "n": 0
     },
     {
-        "t": "HACKER TODO CRIME TEM UM INÍCIO \"SEM CORTES\"",
+        "t": "HACKER TODO CRIME TEM UM INÍCIO",
         "c": "https://image.tmdb.org/t/p/w300/6zHdhfnreagE3Bv6n7BXtC8gk6r.jpg",
         "a": "2016",
         "link": "https://drive.google.com/file/d/1zQ5hk3u9yVkejSU6HxQwyB8khgP9F2FX/preview",
