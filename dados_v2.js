@@ -8950,14 +8950,6 @@ filmes = [
         "n": 0
     },
     {
-        "t": "CHARMING CHRISTMAS EM BUSCA DO NATAL PERFEITO",
-        "c": "https://image.tmdb.org/t/p/w300/dEt9PzISBBIlznoGdX2nowsqBgG.jpg",
-        "a": "2015",
-        "link": "https://drive.google.com/file/d/1vCpzX5n5MC3ie_qp4WfNbOD-8s0l9T5u/preview",
-        "tags": "DUB",
-        "n": 1
-    },
-    {
         "t": "CHATEAU CHRISTMAS",
         "c": "https://image.tmdb.org/t/p/w300/cafDiRUSN2l5e351s7fjk0eXYGN.jpg",
         "a": "2020",
@@ -11492,6 +11484,14 @@ filmes = [
         "n": 0
     },
     {
+        "t": "DIA DE CASAMENTO 6",
+        "c": "https://image.tmdb.org/t/p/w300/2MwTmrsD4RPF9Eu7w9dgZaXupjr.jpg",
+        "a": "2021",
+        "link": "https://drive.google.com/file/d/1kCgJCXl7M2Yl9ggZJ8i-ZVSsBKk7VIXx/preview",
+        "tags": "LEG",
+        "n": 0
+    },
+    {
         "t": "DIA DOS NAMORADOS ALL THINGS VALENTINE",
         "c": "https://image.tmdb.org/t/p/w300/6CG7YWnByyixd2zr8yHjK9OAD9I.jpg",
         "a": "2016",
@@ -11754,6 +11754,14 @@ filmes = [
         "a": "2001",
         "link": "https://drive.google.com/file/d/1lFZPIrvj77HayVS5Y7XWRggNFhTz-JLs/preview",
         "tags": "DUB",
+        "n": 0
+    },
+    {
+        "t": "DOCE TRAPAÇA - HEARTBREAKERS",
+        "c": "https://image.tmdb.org/t/p/w300/5XMLRutKAyZhvHFFJvAvIJyhw6t.jpg",
+        "a": "2001",
+        "link": "https://drive.google.com/file/d/16w4HXIFTPwx8sUxh7sTwhTxCFeliiNzN/preview",
+        "tags": "DUAL",
         "n": 0
     },
     {
@@ -12468,6 +12476,14 @@ filmes = [
         "link": "https://drive.google.com/file/d/17aeGBc1c1BFsDRzaOY-kvcjG4ghNfSR_/preview",
         "tags": "DUAL",
         "n": 0
+    },
+    {
+        "t": "EM BUSCA DO NATAL PERFEITO - CHARMING CHRISTMAS",
+        "c": "https://image.tmdb.org/t/p/w300/dEt9PzISBBIlznoGdX2nowsqBgG.jpg",
+        "a": "2015",
+        "link": "https://drive.google.com/file/d/1vCpzX5n5MC3ie_qp4WfNbOD-8s0l9T5u/preview",
+        "tags": "DUB",
+        "n": 1
     },
     {
         "t": "EM BUSCA DO VALE ENCANTADO",
@@ -14934,14 +14950,6 @@ filmes = [
         "a": "2023",
         "link": "https://drive.google.com/file/d/1uGgnCpifViVZ7lXNf3cK5VMYOarduPsE/preview",
         "tags": "LEG",
-        "n": 0
-    },
-    {
-        "t": "HEARTBREAKERS DOCE TRAPAÇA MATADORAS",
-        "c": "https://image.tmdb.org/t/p/w300/5XMLRutKAyZhvHFFJvAvIJyhw6t.jpg",
-        "a": "2001",
-        "link": "https://drive.google.com/file/d/16w4HXIFTPwx8sUxh7sTwhTxCFeliiNzN/preview",
-        "tags": "DUAL",
         "n": 0
     },
     {
@@ -27557,14 +27565,6 @@ filmes = [
         "link": "https://drive.google.com/file/d/122UNCuCnBMsO3RmReEBKzmUDJb4FfDLZ/preview",
         "tags": "DUB",
         "n": 1
-    },
-    {
-        "t": "SEALED WITH A KISS WEDDING MARCH 6 DIA DE CASAMENTO 6",
-        "c": "https://image.tmdb.org/t/p/w300/2MwTmrsD4RPF9Eu7w9dgZaXupjr.jpg",
-        "a": "2021",
-        "link": "https://drive.google.com/file/d/1kCgJCXl7M2Yl9ggZJ8i-ZVSsBKk7VIXx/preview",
-        "tags": "LEG",
-        "n": 0
     },
     {
         "t": "SEASON FOR LOVE",
