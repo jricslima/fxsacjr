@@ -6904,6 +6904,14 @@ filmes = [
         "n": 0
     },
     {
+        "t": "AS CORES DO AMOR COLORS OF LOVE AN AUTUMN ROMANCE",
+        "c": "https://www.themoviedb.org/t/p/w300/jMsJanDCFJLPloxURLPOSMOTPT8.jpg",
+        "a": "2021",
+        "link": "https://drive.google.com/file/d/1RCRwVkInsQGOijqLEANQWHGqwEJCcHXa/preview",
+        "tags": "LEG",
+        "n": 0
+    },
+    {
         "t": "AS CRÔNICAS DE NÁRNIA O LEÃO, A FEITICEIRA E O GUARDA ROUPA",
         "c": "https://image.tmdb.org/t/p/w300/sDBziWxSTavCNjbayaXaDDwmTiQ.jpg",
         "a": "2005",
@@ -9764,14 +9772,6 @@ filmes = [
         "c": "https://image.tmdb.org/t/p/w300/cB87sNhB5sHTttQnFGbBPHzWxhA.jpg",
         "a": "2023",
         "link": "https://drive.google.com/file/d/1o1zO1lTU17vjcFk0vbTY_hbHJGSHX5M0/preview",
-        "tags": "LEG",
-        "n": 0
-    },
-    {
-        "t": "COLORS OF LOVE AS CORES DO AMOR",
-        "c": "https://www.themoviedb.org/t/p/w300/jMsJanDCFJLPloxURLPOSMOTPT8.jpg",
-        "a": "2021",
-        "link": "https://drive.google.com/file/d/1RCRwVkInsQGOijqLEANQWHGqwEJCcHXa/preview",
         "tags": "LEG",
         "n": 0
     },
