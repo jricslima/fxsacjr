@@ -17404,7 +17404,7 @@ filmes = [
         "n": 0
     },
     {
-        "t": "LUA DE SANGUE",
+        "t": "LUA DE SANGUE CAROLINA MOON",
         "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/rOTKUckzQkBMeEBDh1YheUHHxdF.jpg",
         "a": "2007",
         "link": "https://drive.google.com/file/d/0B1RoysJZ34h_emhkekJXRkg4QVk/preview",
