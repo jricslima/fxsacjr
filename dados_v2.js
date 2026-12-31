@@ -24963,6 +24963,14 @@ filmes = [
         "n": 0
     },
     {
+        "t": "PARA ESCREVER AMOR EM SEUS BRAÇOS",
+        "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/b9MFCTbMv8pKQ2RPpvAx2AYYoMg.jpg",
+        "a": "2015",
+        "link": "https://drive.google.com/file/d/0B37evpT_4mqIbHR2ZUFsV2FmSzA/preview",
+        "tags": "DUAL",
+        "n": 0
+    },
+    {
         "t": "PARA MAIORES",
         "c": "https://image.tmdb.org/t/p/w300/9QBDBlxUdRD0CQPOJXxLCFINIsm.jpg",
         "a": "2013",
@@ -25941,14 +25949,6 @@ filmes = [
         "link2": "https://u.pcloud.link/publink/show?code=XZL4gWJZBxte9jPBKgbDpv3WmGtp45mxlEpy",
         "tags": "DUB",
         "n": 1
-    },
-    {
-        "t": "PRIMEIRO DIA PARA ESCREVER AMOR EM SEUS BRAÇOS",
-        "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/b9MFCTbMv8pKQ2RPpvAx2AYYoMg.jpg",
-        "a": "2015",
-        "link": "https://drive.google.com/file/d/0B37evpT_4mqIbHR2ZUFsV2FmSzA/preview",
-        "tags": "DUAL",
-        "n": 0
     },
     {
         "t": "PRIMEIRO DOMINGO",
