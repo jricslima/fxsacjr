@@ -24745,6 +24745,14 @@ filmes = [
         "n": 0
     },
     {
+        "t": "PAIXÃO DE OCASIÃO PICTURE PERFECT",
+        "c": "https://image.tmdb.org/t/p/w300/7KYXxN1PkVMvPwl1LAxRmpHhWRf.jpg",
+        "a": "1997",
+        "link": "https://drive.google.com/file/d/1OhqTCsXqPwnJ7vsBOOynuAIIXW0R0S8L/preview",
+        "tags": "LEG",
+        "n": 0
+    },
+    {
         "t": "PAIXÃO ETERNA",
         "c": "https://image.tmdb.org/t/p/w300/zJ6LiVvnIL9Nuiskrf1swGJ2fwE.jpg",
         "a": "1987",
@@ -25489,14 +25497,6 @@ filmes = [
         "c": "https://image.tmdb.org/t/p/w300/6j8XUqPooxOzx8yLQIwFnvhf7k6.jpg",
         "a": "2019",
         "link": "https://drive.google.com/file/d/1y3xO1hPVcRmTttG-wGVI1fqFxm4sipzg/preview",
-        "tags": "LEG",
-        "n": 0
-    },
-    {
-        "t": "PICTURE PERFECT PAIXÃO DE OCASIÃO",
-        "c": "https://image.tmdb.org/t/p/w300/7KYXxN1PkVMvPwl1LAxRmpHhWRf.jpg",
-        "a": "1997",
-        "link": "https://drive.google.com/file/d/1OhqTCsXqPwnJ7vsBOOynuAIIXW0R0S8L/preview",
         "tags": "LEG",
         "n": 0
     },
