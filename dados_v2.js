@@ -17018,6 +17018,15 @@ filmes = [
         "n": 0
     },
     {
+        "t": "LOUCADEMIA DE POLÍCIA 2 A PRIMEIRA MISSÃO",
+        "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/jCLtgtj4Vr28ODC4Fr0H06HBDt9.jpg",
+        "a": "1985",
+        "link": "https://drive.google.com/file/d/17uxVRB2zchKZLocWREztoY4e2zIC-Ghs/preview",
+        "link2": "",
+        "tags": "DUB",
+        "n": 0
+    },
+    {
         "t": "LOUCADEMIA DE POLÍCIA 3 DE VOLTA AO TREINAMENTO",
         "c": "https://image.tmdb.org/t/p/w300/rw0w3a6Ql2kngXRdFNvdgAbfiql.jpg",
         "a": "1986",
@@ -17306,6 +17315,15 @@ filmes = [
         "n": 0
     },
     {
+        "t": "LOVE REINS AT CHRISTMAS",
+        "c": "https://image.tmdb.org/t/p/w300/htakZgmaQ3aZoXLJ6Rnqa49Pvtx.jpg",
+        "a": "2026",
+        "link": "https://drive.google.com/file/d/1GP_d_ne3EwSGBhtkZl-ETGGhB2SSHDLx/preview",
+        "link2": "https://u.pcloud.link/publink/show?code=XZlqAjJZOTdR2PJG6Gfj7GYzVv8EJbv4x8tk",
+        "tags": "LEG",
+        "n": 0
+    },
+    {
         "t": "LOVE STRIKES TWICE",
         "c": "https://image.tmdb.org/t/p/w300/hSyJ9LgyRbinRP5NazWUcjBmCh5.jpg",
         "a": "2021",
@@ -17394,6 +17412,15 @@ filmes = [
         "n": 0
     },
     {
+        "t": "LUA DE SANGUE CAROLINA MOON",
+        "c": "https://image.tmdb.org/t/p/w300/rOTKUckzQkBMeEBDh1YheUHHxdF.jpg",
+        "a": "2007",
+        "link": "https://u.pcloud.link/publink/show?code=XZFlz5JZsd3Kf7KLo2LdzDTYFVlMbVpcP1oV",
+        "link2": "",
+        "tags": "LEG",
+        "n": 0
+    },
+    {
         "t": "LUCICREIDE VAI PRA MARTE",
         "c": "https://image.tmdb.org/t/p/w300/ywI9s6pn9bo4MCbN3h6AE79TJas.jpg",
         "a": "2021",
@@ -17463,6 +17490,15 @@ filmes = [
         "a": "2010",
         "link": "https://drive.google.com/file/d/1Ilm-xywcxZhhxKaSf5_6154lRFGdhx2R/preview",
         "tags": "LEG",
+        "n": 0
+    },
+    {
+        "t": "MA",
+        "c": "https://image.tmdb.org/t/p/w300/cUm0ziqfmWXn60lv5JqM06GLn9O.jpg",
+        "a": "2019",
+        "link": "https://drive.google.com/file/d/1eUA5xon9jUsYo-j7C5oc7LkTRDnz7n8W/preview",
+        "link2": "",
+        "tags": "DUB",
         "n": 0
     },
     {
@@ -17552,6 +17588,15 @@ filmes = [
         "a": "2002",
         "link": "https://drive.google.com/file/d/1LLbu7P5JdRmtypC-ITR9OJF1ASWsPJ2-/preview",
         "tags": "DUB",
+        "n": 0
+    },
+    {
+        "t": "MALÉVOLA",
+        "c": "https://image.tmdb.org/t/p/w300/ga1I9MwWnqXpbVBwE5NO1xTrpZS.jpg",
+        "a": "2014",
+        "link": "https://drive.google.com/file/d/1smQZ1QaWiIkIDJVwuMWrOzUUw_8RNpyY/preview",
+        "link2": "",
+        "tags": "DUAL",
         "n": 0
     },
     {
@@ -19432,6 +19477,15 @@ filmes = [
         "n": 0
     },
     {
+        "t": "NAMORADA DE ALUGUEL",
+        "c": "https://image.tmdb.org/t/p/w300/xddXbXtvAZ4Tk4J1P24x2Tj53Ct.jpg",
+        "a": "1987",
+        "link": "https://drive.google.com/file/d/1OT0GVZUCDELmcDLjUrX1zsugSm1xEmC3/preview",
+        "link2": "",
+        "tags": "DUAL",
+        "n": 0
+    },
+    {
         "t": "NAMORADOS DO NATAL PASSADO BOYFRIENDS OF CHRISTMAS PAST",
         "c": "https://image.tmdb.org/t/p/w300/8RPDqwWcWwUyU1ok5H8sArKlbNk.jpg",
         "a": "2021",
@@ -20065,6 +20119,15 @@ filmes = [
         "link": "https://drive.google.com/file/d/1Rld4eSzJkCxtNmzAU2TnSlmFtrpbYBwS/preview",
         "tags": "LEG",
         "n": 1
+    },
+    {
+        "t": "NAUGHTY OR NICE",
+        "c": "https://image.tmdb.org/t/p/w300/9NCi7SvwReCxQVbcppR7A0Cds4w.jpg",
+        "a": "2012",
+        "link": "https://drive.google.com/file/d/1v614ZOb_0VhJ2ISK4kQ_tjLfktpirUTC/preview",
+        "link2": "https://u.pcloud.link/publink/show?code=XZM5CeJZ70YQ6xr8Imp5DTtQkcR9HjHJnjgbG0b9zNhclaRiY2rX",
+        "tags": "LEG",
+        "n": 0
     },
     {
         "t": "NAVIGATING CHRISTMAS",
@@ -27216,6 +27279,15 @@ filmes = [
         "n": 0
     },
     {
+        "t": "ROMANCE NAS ALTURAS ROMANCE IN THE AIR",
+        "c": "https://image.tmdb.org/t/p/w300/a6iv7xx0nbIqUzTFJwqHMB4xFXd.jpg",
+        "a": "2020",
+        "link": "https://drive.google.com/file/d/15xXIqiGYQqCgyO1cks9_sN0QuvvWDWCB/preview",
+        "link2": "",
+        "tags": "DUB",
+        "n": 0
+    },
+    {
         "t": "ROMANCE NO AR UMA GAROTA APAIXONADA",
         "c": "https://image.tmdb.org/t/p/w300/A0vnz6yL39gzdLEEJfKwMm5UrNM.jpg",
         "a": "2024",
@@ -29215,6 +29287,15 @@ filmes = [
         "n": 0
     },
     {
+        "t": "TESTEMUNHA DO SILENCIO",
+        "c": "https://image.tmdb.org/t/p/w300/5F6sC0mqgiaoN6fwVaNLIqRQAMJ.jpg",
+        "a": "1994",
+        "link": "https://drive.google.com/file/d/137nRvNVfnPg_32mZQmUHsoJYC97UJ_EX/preview",
+        "link2": "",
+        "tags": "DUAL",
+        "n": 0
+    },
+    {
         "t": "THE AMERICAN MALL",
         "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/mDglbQwHIsOIvqSy0CwUihG8Y5J.jpg",
         "a": "2008",
@@ -29784,6 +29865,15 @@ filmes = [
         "a": "2022",
         "link": "https://drive.google.com/file/d/1ypJs1vMRN1YEUbvZVuHJCz7dNsglzqwo/preview",
         "link2": "https://u.pcloud.link/publink/show?code=XZXVDDJZGyHsyC6JeDYfIH0QlYMw3zodjS0RrsoWRiRizlNJghpJ",
+        "tags": "LEG",
+        "n": 0
+    },
+    {
+        "t": "THE WILDE WEDDING WILDE SE CASA NOVAMENTE",
+        "c": "https://image.tmdb.org/t/p/w300/xGGAo72N0ChLSzvmbaIoh4aVr5g.jpg",
+        "a": "2017",
+        "link": "https://drive.google.com/file/d/1hB5E5nzLucX_YkT0ASR8D160KWdQE-Wv/preview",
+        "link2": "",
         "tags": "LEG",
         "n": 0
     },
@@ -31934,6 +32024,15 @@ filmes = [
         "n": 1
     },
     {
+        "t": "UM NATAL PARA A FAMÍLIA",
+        "c": "https://image.tmdb.org/t/p/w300/uwpHc6LwpbQOLT8KMo0rNr6iYWf.jpg",
+        "a": "2023",
+        "link": "https://drive.google.com/file/d/186nNXBtAs7APRz8OEzxZxdqfqVyQFQzN/preview",
+        "link2": "",
+        "tags": "DUAL",
+        "n": 1
+    },
+    {
         "t": "UM NATAL PARA RECOMEÇAR",
         "c": "https://image.tmdb.org/t/p/w300/iMqmE5FDskm86W3Vlbou46NaUQY.jpg",
         "a": "2012",
@@ -32130,6 +32229,15 @@ filmes = [
         "c": "https://image.tmdb.org/t/p/w300/sGDtvTTULLaoggwS6aETFBr2IJH.jpg",
         "a": "2013",
         "link": "https://drive.google.com/file/d/1hQvGoP0QrZ7BbyNBf4yiT1Z82RUuspgX/preview",
+        "tags": "DUB",
+        "n": 1
+    },
+    {
+        "t": "UM PRESENTE DE NATAL TROCA DE NATAL",
+        "c": "https://image.tmdb.org/t/p/w300/sGDtvTTULLaoggwS6aETFBr2IJH.jpg",
+        "a": "2013",
+        "link": "https://drive.google.com/file/d/1FllfHFb8lE-_nbo6HtRzkTlB-mf4Mo5t/preview",
+        "link2": "",
         "tags": "DUB",
         "n": 1
     },
@@ -33311,6 +33419,15 @@ filmes = [
         "c": "https://image.tmdb.org/t/p/w300/8ojSQ3BLHVORyOxYmNJROonWivX.jpg",
         "a": "2008",
         "link": "https://drive.google.com/file/d/1NFbMu9ruBxyBtaKXIfLzYIFd0MKnfZUW/preview",
+        "tags": "DUB",
+        "n": 0
+    },
+    {
+        "t": "VIAGEM AO FUNDO DO MAR O FILME",
+        "c": "https://placehold.jp/24/111111/ffffff/300x450.png?text=Sem%20Capa",
+        "a": "----",
+        "link": "https://drive.google.com/file/d/1DqVB6h_koALwSBkmW5C3NbFiAanybCyZ/preview",
+        "link2": "",
         "tags": "DUB",
         "n": 0
     },
