@@ -33424,8 +33424,8 @@ filmes = [
     },
     {
         "t": "VIAGEM AO FUNDO DO MAR O FILME",
-        "c": "https://placehold.jp/24/111111/ffffff/300x450.png?text=Sem%20Capa",
-        "a": "----",
+        "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/gmQfZyitkPCliAKkKb41zAFJZ77.jpg",
+        "a": "1961",
         "link": "https://drive.google.com/file/d/1DqVB6h_koALwSBkmW5C3NbFiAanybCyZ/preview",
         "link2": "",
         "tags": "DUB",
