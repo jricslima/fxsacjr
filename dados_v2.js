@@ -21419,6 +21419,14 @@ filmes = [
         "n": 0
     },
     {
+        "t": "O DIA SEGUINTE THE DAY AFTER",
+        "c": "https://image.tmdb.org/t/p/w300/qh38EtpOXUzFZ0B9VKUQ1fCxMIW.jpg",
+        "a": "1983",
+        "link": "https://drive.google.com/file/d/1qplLsz0TiCu_QOSWsuvstvxCj1wMbRT3/preview",
+        "tags": "LEG",
+        "n": 0
+    },
+    {
         "t": "O DIABO VESTE PRADA",
         "c": "https://image.tmdb.org/t/p/w300/clsvqIWM5ZILUcHjobQd4WtHZdu.jpg",
         "a": "2006",
@@ -29254,14 +29262,6 @@ filmes = [
         "n": 0
     },
     {
-        "t": "TESE",
-        "c": "https://image.tmdb.org/t/p/w300/iLuHJVcKAYnudYLzmjJNkWPRgr4.jpg",
-        "a": "2018",
-        "link": "https://drive.google.com/file/d/1QMNL6nEClJWirVY2cgRUmmaMg-TX3Jwi/preview",
-        "tags": "DUB",
-        "n": 0
-    },
-    {
         "t": "TESOUROS DE FAMÍLIA",
         "c": "https://image.tmdb.org/t/p/w300/wgauwSUoC1KI6zwvoKOr4umWZtm.jpg",
         "a": "2018",
@@ -29482,14 +29482,6 @@ filmes = [
         "c": "https://www.themoviedb.org/t/p/w300/91RCUBGYRbzfNztAobF0YhYbRvQ.jpg",
         "a": "2023",
         "link": "https://drive.google.com/file/d/1swAPqA-x-G8g2f_rQM5KxbxskYolE4-R/preview",
-        "tags": "LEG",
-        "n": 0
-    },
-    {
-        "t": "THE DAY AFTER O DIA SEGUINTE",
-        "c": "https://image.tmdb.org/t/p/w300/qh38EtpOXUzFZ0B9VKUQ1fCxMIW.jpg",
-        "a": "1983",
-        "link": "https://drive.google.com/file/d/1qplLsz0TiCu_QOSWsuvstvxCj1wMbRT3/preview",
         "tags": "LEG",
         "n": 0
     },
