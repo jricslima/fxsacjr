@@ -29248,14 +29248,6 @@ filmes = [
         "n": 0
     },
     {
-        "t": "TESTE1",
-        "c": "https://image.tmdb.org/t/p/w300/Pys1wA5QX4oUl6SuABl4en2Yhc.jpg",
-        "a": "2020",
-        "link": "https://drive.google.com/file/d/1r9fx6hweIHisXhetHI9ZcMnY9_D9rPme/preview",
-        "tags": "LEG",
-        "n": 0
-    },
-    {
         "t": "THE AMERICAN MALL",
         "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/mDglbQwHIsOIvqSy0CwUihG8Y5J.jpg",
         "a": "2008",
