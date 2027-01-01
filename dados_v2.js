@@ -29619,7 +29619,7 @@ filmes = [
         "n": 0
     },
     {
-        "t": "THE LOST PRINCE PARTE 1 MP4",
+        "t": "THE LOST PRINCE PARTE 1",
         "c": "https://www.themoviedb.org/t/p/w300/zZpxLBO57UWkYIzjyTUOYabmc3v.jpg",
         "a": "2003",
         "link": "https://drive.google.com/file/d/1wI5o6HNOIMcjcvrz6X-Lnl4r5Q2rp9k4/preview",
@@ -29627,7 +29627,7 @@ filmes = [
         "n": 0
     },
     {
-        "t": "THE LOST PRINCE PARTE 2 MP4",
+        "t": "THE LOST PRINCE PARTE 2",
         "c": "https://www.themoviedb.org/t/p/w300/jrVLyB87DKfx7YNaCc5pSlALmhK.jpg",
         "a": "2003",
         "link": "https://drive.google.com/file/d/1alYxAyz0ktdTIX6Lz6eLnIAlN4IVQV-6/preview",
