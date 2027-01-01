@@ -33652,6 +33652,14 @@ filmes = [
         "n": 0
     },
     {
+        "t": "VOCÊ NÃO PODE BEIJAR A NOIVA YOU MAY NOT KISS THE BRIDE",
+        "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/hTmZjfNuGUko6N8zTSN1rsVBFsV.jpg",
+        "a": "2011",
+        "link": "https://drive.google.com/file/d/1ANW_3Alh-6KCkKiAp2I1o4j_uzhmhMFB/preview",
+        "tags": "LEG",
+        "n": 0
+    },
+    {
         "t": "VOCÊ NÃO PODE LUTAR NO NATAL YOU CAN'T FIGHT CHRISTMAS",
         "c": "https://image.tmdb.org/t/p/w300/qeceU9AsdHu9H6ZZax4MfeDj7A7.jpg",
         "a": "2017",
@@ -33897,14 +33905,6 @@ filmes = [
         "a": "2019",
         "link": "https://drive.google.com/file/d/1EeWw8Epjvtg1dXLJIhLZPv532dbia_nz/preview",
         "tags": "DUB",
-        "n": 0
-    },
-    {
-        "t": "YOU MAY NOT KISS THE BRIDE VOCÊ NÃO PODE BEIJAR A NOIVA",
-        "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/hTmZjfNuGUko6N8zTSN1rsVBFsV.jpg",
-        "a": "2011",
-        "link": "https://drive.google.com/file/d/1ANW_3Alh-6KCkKiAp2I1o4j_uzhmhMFB/preview",
-        "tags": "LEG",
         "n": 0
     },
     {
