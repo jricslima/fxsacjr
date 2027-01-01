@@ -31130,7 +31130,7 @@ filmes = [
         "n": 0
     },
     {
-        "t": "UM CONTO QUASE DE FADAS - THE BEAUTICIAN AND THE BEAST",
+        "t": "UM CONTO QUASE DE FADAS THE BEAUTICIAN AND THE BEAST",
         "c": "https://image.tmdb.org/t/p/w300/n24gI7sFac4oWH4ZudQR1uXt46e.jpg",
         "a": "1997",
         "link": "https://drive.google.com/file/d/13KV3FKnVCjJT8h4YkWQVADOGz1bb4IHf/preview",
