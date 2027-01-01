@@ -109,7 +109,7 @@
 <div id="chegada-final" style="text-align: center; padding: 50px; clear: both;">--- FIM DA OPÇÃO PESQUISADA ---</div>
 
 <script src="dados_v2.js?v=202611082047"></script>
-<script src="series_acervo.js?v=202612282000"></script>
+<script src="series_acervo.js?v=202701011926"></script>
 
 <script>
 let fonteDados = [];
@@ -154,9 +154,19 @@ function normalizarTituloFilmeJS(titulo) {
         .trim();
 }
 
+// Obras que são um filme só partido em arquivos: as partes contam como 1.
+// Minissérie em partes NÃO entra aqui (ex: Case-se Comigo conta 2).
+const PARTES_UNIFICADAS = new Set([
+    'o mundo de sofia',
+]);
+
 function obterChaveUnicaFilmeJS(item) {
-    const titulo = normalizarTituloFilmeJS(item?.t);
+    let titulo = normalizarTituloFilmeJS(item?.t);
     if (!titulo) return '';
+    const semParte = titulo.replace(/\s+parte\s*\d+$/, '').trim();
+    if (PARTES_UNIFICADAS.has(semParte)) {
+        titulo = semParte;
+    }
     const anoBruto = String(item?.a || item?.y || item?.ano || '');
     const m = anoBruto.match(/\d{4}/);
     const ano = m ? m[0] : '';
@@ -170,10 +180,27 @@ function obterTotalExibido() {
         );
         return seriesUnicas.size;
     }
-    const filmesUnicos = new Set(
+    const chaves = [...new Set(
         listaAtual.map(item => obterChaveUnicaFilmeJS(item)).filter(Boolean)
-    );
-    return filmesUnicos.size;
+    )];
+    const pares = chaves.map(k => {
+        const i = k.lastIndexOf('__');
+        return i > -1 ? { titulo: k.slice(0, i), ano: k.slice(i + 2) } : { titulo: k, ano: '' };
+    }).sort((a, b) => a.titulo.length - b.titulo.length);
+    const ehFilhoDe = (filho, pai) =>
+        pai.ano === filho.ano &&
+        pai.titulo.includes(' ') &&
+        filho.titulo.startsWith(pai.titulo + ' ') &&
+        !/^\d/.test(filho.titulo.slice(pai.titulo.length + 1));
+    const mantidos = [];
+    pares.forEach(p => {
+        const pai = mantidos.find(m => ehFilhoDe(p, m));
+        if (!pai) { mantidos.push(p); return; }
+        const irmaos = pares.filter(outro => outro !== p && ehFilhoDe(outro, pai));
+        if (irmaos.length === 0) return;
+        mantidos.push(p);
+    });
+    return mantidos.length;
 }
 
 function renderizar(itens, anexar = false) {

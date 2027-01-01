@@ -32584,7 +32584,7 @@ filmes = [
         "n": 0
     },
     {
-        "t": "UMA CINDERELA EM ROMA 1/2",
+        "t": "UMA CINDERELA EM ROMA PARTE 1",
         "c": "https://m.media-amazon.com/images/M/MV5BNmJlMDA3MzQtZjFjNS00YTFhLTllMWMtMGUwN2I2NmU2ZDQ2XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
         "a": "2011",
         "link": "https://drive.google.com/file/d/1AeEBme4Kl7byqMYhrT-iyh4TMlrokriq/preview",
@@ -32592,7 +32592,7 @@ filmes = [
         "n": 0
     },
     {
-        "t": "UMA CINDERELA EM ROMA 2/2",
+        "t": "UMA CINDERELA EM ROMA PARTE 2",
         "c": "https://image.tmdb.org/t/p/w600_and_h900_face/ra9BmF5ZYVBuGqK6fMFexiexShg.jpg",
         "a": "2011",
         "link": "https://drive.google.com/file/d/1fcVAJ2NnJpNTDUitpSDGuvzk8yOAHiuG/preview",
