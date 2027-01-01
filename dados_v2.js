@@ -29248,6 +29248,15 @@ filmes = [
         "n": 0
     },
     {
+        "t": "TESTEMUNHA DO SILENCIO",
+        "c": "https://image.tmdb.org/t/p/w300/5F6sC0mqgiaoN6fwVaNLIqRQAMJ.jpg",
+        "a": "1994",
+        "link": "https://drive.google.com/file/d/137nRvNVfnPg_32mZQmUHsoJYC97UJ_EX/preview",
+        "link2": "https://u.pcloud.link/publink/show?code=XZXHKeJZbb7xs0yyngYezIf2QqC89FoCaxuYaEz0fmwwfscTOANb",
+        "tags": "DUAL",
+        "n": 0
+    },
+    {
         "t": "THE AMERICAN MALL",
         "c": "https://www.themoviedb.org/t/p/w600_and_h900_face/mDglbQwHIsOIvqSy0CwUihG8Y5J.jpg",
         "a": "2008",
