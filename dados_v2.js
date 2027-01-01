@@ -11725,7 +11725,7 @@ filmes = [
         "n": 0
     },
     {
-        "t": "DOCE TRAPAÇA",
+        "t": "DOCE TRAPAÇA - HEARTBREAKERS",
         "c": "https://image.tmdb.org/t/p/w300/5XMLRutKAyZhvHFFJvAvIJyhw6t.jpg",
         "a": "2001",
         "link": "https://drive.google.com/file/d/1lFZPIrvj77HayVS5Y7XWRggNFhTz-JLs/preview",
